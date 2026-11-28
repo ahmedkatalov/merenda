@@ -12,6 +12,7 @@ import (
 	"syscall"
 	"time"
 
+	"merenda/backend/internal/catalogphotos"
 	"merenda/backend/internal/config"
 	"merenda/backend/internal/db"
 	"merenda/backend/internal/httpapi"
@@ -66,6 +67,13 @@ func run() error {
 	store, err := storage.NewLocal(cfg.UploadDir, "/uploads")
 	if err != nil {
 		return err
+	}
+	installed, err := catalogphotos.Install(ctx, store)
+	if err != nil {
+		return fmt.Errorf("catalog photos: %w", err)
+	}
+	if installed > 0 {
+		log.Info("catalog photos installed", "files", installed)
 	}
 	repos := repo.New(pool, store.PublicURL)
 

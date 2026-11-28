@@ -23,6 +23,7 @@ export function useOpenProduct(product: Product, menuId: string) {
   const open = useProductSheet((s) => s.open);
   const onOpen = (): void => open(product, menuId);
   const onKey = (e: KeyboardEvent): void => {
+    if (e.target !== e.currentTarget) return;
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
       onOpen();
@@ -56,7 +57,7 @@ export function ProductCard({ product, menuId, settings, fallbackIcon, className
         <div className="relative">
           <MediaImage
             media={media}
-            aspectClass={ASPECT_CLASS[settings.imageAspect]}
+            aspectClass={cn(ASPECT_CLASS[settings.imageAspect], !media && 'max-md:aspect-[5/2]')}
             fallbackIcon={fallbackIcon}
             rounded={false}
             sizes={sizes}
@@ -72,7 +73,7 @@ export function ProductCard({ product, menuId, settings, fallbackIcon, className
           <p className="line-clamp-2 text-[0.875rem] leading-relaxed text-muted">{product.description}</p>
         ) : null}
         {settings.showTags ? <ProductTags tags={product.tags} /> : null}
-        <div className="mt-auto flex items-center justify-between gap-3 pt-2">
+        <div className="mt-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-2 pt-3">
           <Price priceMinor={product.priceMinor} oldPriceMinor={product.oldPriceMinor} currency={currency} />
           {unavailable ? (
             <span className="text-[0.8125rem] font-medium text-muted">{t.menu.unavailable}</span>

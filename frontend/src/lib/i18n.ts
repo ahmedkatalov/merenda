@@ -57,6 +57,15 @@ export const t = {
     quantity: 'Количество',
     attributes: 'Характеристики',
     openProduct: 'Открыть карточку',
+    allCategories: 'Все категории',
+    chooseCategory: 'Выберите, что хочется попробовать',
+    swipeProducts: 'Листайте блюда',
+    productPosition: (i: number, n: number) => `Блюдо ${i} из ${n}`,
+    productCount: (n: number) => {
+      const last = n % 10;
+      const teen = n % 100 >= 11 && n % 100 <= 14;
+      return `${n} ${!teen && last === 1 ? 'блюдо' : !teen && last >= 2 && last <= 4 ? 'блюда' : 'блюд'}`;
+    },
   },
   cart: {
     title: 'Корзина',

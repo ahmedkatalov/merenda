@@ -76,10 +76,10 @@ export function AddButton({ product, menuId, size = 'md', labelled, stepper = tr
       size={size}
       iconOnly={!labelled}
       onClick={onAdd}
-      aria-label={title}
+      aria-label={`${title}: ${product.name}`}
       title={title}
       aria-disabled={blocked || undefined}
-      className={cn(blocked && 'opacity-55 saturate-50', 'relative overflow-hidden', className)}
+      className={cn(blocked && 'opacity-55 saturate-50', 'relative min-h-11 min-w-11 shrink-0 overflow-hidden', className)}
     >
       <AnimatePresence mode="wait" initial={false}>
         {justAdded ? (

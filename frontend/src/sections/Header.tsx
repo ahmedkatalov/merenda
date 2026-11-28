@@ -5,6 +5,7 @@ import { ButtonLink } from '@/components/ui/Button';
 import { Container } from '@/components/ui/Container';
 import { Sheet } from '@/components/ui/Sheet';
 import { StatusPill } from '@/components/ui/StatusPill';
+import { Icon } from '@/components/ui/Icon';
 import { cn } from '@/lib/cn';
 import { mediaUrl } from '@/lib/api';
 import { useScrolled } from '@/lib/hooks';
@@ -80,7 +81,7 @@ export function Header({ section }: { section: PageSection }) {
           </nav>
         ) : null}
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
-          {s.showStatus ? <StatusPill status={status} size="sm" className="hidden sm:inline-flex" /> : null}
+          {s.showStatus ? <span className="hidden sm:inline-flex"><StatusPill status={status} size="sm" /></span> : null}
           {s.ctaLabel && s.ctaUrl ? (
             <ButtonLink href={s.ctaUrl} variant="secondary" size="sm" className="hidden md:inline-flex" target={s.ctaUrl.startsWith('http') ? '_blank' : undefined} rel="noopener">
               {s.ctaLabel}
@@ -88,7 +89,7 @@ export function Header({ section }: { section: PageSection }) {
           ) : null}
           {s.showCart && ordering.enabled ? <CartButton /> : null}
           {nav.length || s.showStatus ? (
-            <button type="button" onClick={() => setNavOpen(true)} aria-label={t.nav.openMenu} className="flex size-11 items-center justify-center rounded-full text-heading transition-colors hover:bg-surface-alt lg:hidden">
+            <button type="button" onClick={() => setNavOpen(true)} aria-label={t.nav.openMenu} aria-haspopup="dialog" aria-expanded={navOpen} className="flex size-11 items-center justify-center rounded-button border border-border bg-surface-solid text-heading transition-colors hover:bg-surface-alt lg:hidden">
               <MenuIcon className="size-6" strokeWidth={1.75} />
             </button>
           ) : null}
@@ -97,10 +98,11 @@ export function Header({ section }: { section: PageSection }) {
       <Sheet open={navOpen} onClose={() => setNavOpen(false)} title={site.business.name}>
         <div className="flex flex-col gap-4 pb-2">
           {s.showStatus ? <StatusPill status={status} verbose /> : null}
-          <nav aria-label={t.nav.ariaMain} className="flex flex-col">
+          <nav aria-label={t.nav.ariaMain} className="flex flex-col gap-2">
             {nav.map((item) => (
-              <a key={item.id} href={`#${item.anchor}`} onClick={go(item.anchor)} className="flex min-h-12 items-center border-b border-border/70 font-heading text-[1.25rem] text-heading last:border-b-0">
-                {item.label}
+              <a key={item.id} href={`#${item.anchor}`} onClick={go(item.anchor)} className="flex min-h-16 items-center gap-3 rounded-card border border-border px-3 py-2 text-[1.0625rem] font-semibold text-heading transition-colors hover:bg-surface-alt">
+                <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-primary-soft text-primary"><Icon name={item.icon} className="size-5" strokeWidth={1.75} aria-hidden /></span>
+                <span>{item.label}</span>
               </a>
             ))}
           </nav>

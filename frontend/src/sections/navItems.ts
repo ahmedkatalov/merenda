@@ -10,10 +10,20 @@ const NAV_LABELS: Partial<Record<SectionType, string>> = {
   contacts: t.nav.contacts,
 };
 
+const NAV_ICONS: Partial<Record<SectionType, string>> = {
+  menu: 'utensils-crossed',
+  promotions: 'gift',
+  about: 'coffee',
+  gallery: 'camera',
+  hours: 'clock',
+  contacts: 'map-pin',
+};
+
 export interface NavItem {
   id: string;
   anchor: string;
   label: string;
+  icon: string;
 }
 
 /** Anchor id for a section: the type for the first instance, `type-n` afterwards. */
@@ -36,7 +46,7 @@ export function buildNavItems(sections: PageSection[]): NavItem[] {
     const label = NAV_LABELS[s.type];
     if (!label || usedTypes.has(s.type)) continue;
     usedTypes.add(s.type);
-    items.push({ id: s.id, anchor: anchors.get(s.id) ?? s.type, label });
+    items.push({ id: s.id, anchor: anchors.get(s.id) ?? s.type, label, icon: NAV_ICONS[s.type] ?? 'sparkles' });
   }
   return items;
 }

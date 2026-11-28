@@ -36,7 +36,7 @@ export function MediaImage({
 }: Props) {
   const src = imageSource(media, prefer);
   return (
-    <div className={cn('relative w-full overflow-hidden', aspectClass, rounded && 'rounded-image', !src && 'placeholder-pattern', className)}>
+    <div className={cn('relative overflow-hidden', aspectClass, rounded && 'rounded-image', !src && 'placeholder-pattern', className)}>
       {src ? (
         <img
           src={src.src}

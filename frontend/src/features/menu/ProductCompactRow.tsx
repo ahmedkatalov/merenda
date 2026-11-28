@@ -24,27 +24,27 @@ export function ProductCompactRow({ product, menuId, settings, className }: Prod
       onKeyDown={onKey}
       aria-label={`${product.name}. ${t.menu.openProduct}`}
       className={cn(
-        'group -mx-2 flex items-start gap-2 rounded-input px-2 py-2.5 text-left outline-none transition-colors hover:bg-surface-alt/60 focus-visible:ring-2 focus-visible:ring-accent',
+        'group -mx-2 flex flex-wrap items-start gap-2 rounded-input px-2 py-3 text-left outline-none transition-colors hover:bg-surface-alt/60 focus-visible:ring-2 focus-visible:ring-accent',
         unavailable && 'opacity-60',
         className,
       )}
     >
-      <div className="flex min-w-0 flex-1 flex-col gap-0.5">
+      <div className="flex min-w-[min(100%,12rem)] flex-1 flex-col gap-1">
         <div className="flex items-baseline">
           <span className="min-w-0 font-heading text-[1rem] leading-snug text-heading md:text-[1.0625rem]">
             {product.name}
             {settings.showTags && marks.length ? (
-              <span className="ml-2 align-middle text-[0.6875rem] font-body font-semibold uppercase tracking-wider text-accent">{marks.join(' · ')}</span>
+              <span className="ml-2 align-middle text-[0.75rem] font-body font-semibold text-primary">{marks.join(' · ')}</span>
             ) : null}
           </span>
           <span className="dot-leader" aria-hidden />
-          <span className="flex shrink-0 items-baseline gap-2 whitespace-nowrap">
+          <span className="flex shrink-0 flex-wrap items-baseline justify-end gap-x-2 whitespace-nowrap">
             {hasOld ? <span className="text-[0.75rem] text-muted line-through">{formatMoney(product.oldPriceMinor ?? 0, currency)}</span> : null}
             <span className="font-semibold tabular-nums text-heading">{formatMoney(product.priceMinor, currency)}</span>
           </span>
         </div>
         {settings.showDescriptions && product.description ? (
-          <p className="line-clamp-2 pr-4 text-[0.8125rem] leading-relaxed text-muted">{product.description}</p>
+          <p className="line-clamp-2 pr-4 text-[0.875rem] leading-relaxed text-muted">{product.description}</p>
         ) : null}
         {unavailable ? <span className="text-[0.75rem] font-medium text-muted">{t.menu.unavailable}</span> : null}
       </div>

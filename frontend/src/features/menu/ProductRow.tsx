@@ -32,8 +32,8 @@ export function ProductRow({ product, menuId, settings, fallbackIcon, className 
           media={media}
           aspectClass="aspect-square"
           fallbackIcon={fallbackIcon}
-          sizes="96px"
-          className="w-24 shrink-0"
+          sizes="(min-width: 640px) 96px, 80px"
+          className="w-20 shrink-0 self-start sm:w-24"
           imgClassName={cn(unavailable && 'grayscale')}
         />
       ) : null}
@@ -41,10 +41,10 @@ export function ProductRow({ product, menuId, settings, fallbackIcon, className 
         <ProductBadges product={product} withAvailability />
         <h3 className="text-[1rem] leading-snug md:text-[1.0625rem]">{product.name}</h3>
         {settings.showDescriptions && product.description ? (
-          <p className="line-clamp-2 text-[0.8125rem] leading-relaxed text-muted">{product.description}</p>
+          <p className="line-clamp-2 text-[0.875rem] leading-relaxed text-muted">{product.description}</p>
         ) : null}
         {settings.showTags ? <ProductTags tags={product.tags} /> : null}
-        <div className="mt-auto flex items-center justify-between gap-3 pt-1.5">
+        <div className="mt-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-2 pt-1.5">
           <Price priceMinor={product.priceMinor} oldPriceMinor={product.oldPriceMinor} currency={currency} size="sm" />
           {unavailable ? (
             <span className="text-[0.75rem] font-medium text-muted">{t.menu.unavailable}</span>

@@ -1,5 +1,7 @@
-import { LayoutGroup, motion } from 'motion/react';
-import { useEffect, useLayoutEffect, useRef } from 'react';
+import { Check, LayoutGrid } from 'lucide-react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { Icon } from '@/components/ui/Icon';
+import { Sheet } from '@/components/ui/Sheet';
 import { cn } from '@/lib/cn';
 import { t } from '@/lib/i18n';
 
@@ -7,6 +9,8 @@ export interface CategoryNavItem {
   id: string;
   anchor: string;
   name: string;
+  icon: string;
+  count: number;
 }
 
 interface Props {
@@ -15,14 +19,16 @@ interface Props {
   onSelect: (anchor: string) => void;
 }
 
-/** Sticky, horizontally scrollable category chips with scroll-spy highlight. */
+/** A thumb-friendly rail and a full category picker for longer menus. */
 export function CategoryNav({ items, activeAnchor, onSelect }: Props) {
   const barRef = useRef<HTMLDivElement>(null);
   const scrollerRef = useRef<HTMLDivElement>(null);
+  const [pickerOpen, setPickerOpen] = useState(false);
+  const hasNavigation = items.length > 1;
 
   useLayoutEffect(() => {
     const bar = barRef.current;
-    if (!bar) return;
+    if (!bar || !hasNavigation) return;
     const root = document.documentElement;
     const update = (): void => root.style.setProperty('--catnav-h', `${bar.offsetHeight}px`);
     update();
@@ -32,24 +38,27 @@ export function CategoryNav({ items, activeAnchor, onSelect }: Props) {
       ro.disconnect();
       root.style.setProperty('--catnav-h', '0px');
     };
-  }, []);
+  }, [hasNavigation]);
 
   useEffect(() => {
     const scroller = scrollerRef.current;
     if (!scroller || !activeAnchor) return;
     const chip = scroller.querySelector<HTMLElement>(`[data-anchor="${activeAnchor}"]`);
     if (!chip) return;
-    const target = chip.offsetLeft - scroller.clientWidth / 2 + chip.offsetWidth / 2;
-    scroller.scrollTo({ left: Math.max(0, target), behavior: 'smooth' });
-  }, [activeAnchor]);
+    const left = scroller.scrollLeft + chip.getBoundingClientRect().left - scroller.getBoundingClientRect().left;
+    scroller.scrollTo({
+      left: Math.max(0, left - (scroller.clientWidth - chip.offsetWidth) / 2),
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+    });
+  }, [activeAnchor, items]);
 
-  if (items.length < 2) return null;
+  if (!hasNavigation) return null;
 
   return (
-    <div ref={barRef} className="sticky z-30 -mx-4 mb-6 blur-surface px-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8" style={{ top: 'var(--sticky-top)' }}>
-      <LayoutGroup id="category-nav">
-        <nav aria-label={t.menu.categories}>
-          <div ref={scrollerRef} className="flex gap-2 overflow-x-auto py-2.5 scrollbar-none [scroll-padding-inline:1rem]">
+    <>
+      <div ref={barRef} className="category-navigation" style={{ top: 'var(--sticky-top)' }}>
+        <nav aria-label={t.menu.categories} className="flex min-w-0 items-center gap-2">
+          <div ref={scrollerRef} className="category-navigation-scroll scrollbar-none">
             {items.map((item) => {
               const isActive = item.anchor === activeAnchor;
               return (
@@ -59,25 +68,57 @@ export function CategoryNav({ items, activeAnchor, onSelect }: Props) {
                   data-anchor={item.anchor}
                   aria-current={isActive ? 'true' : undefined}
                   onClick={() => onSelect(item.anchor)}
-                  className={cn(
-                    'relative inline-flex h-10 shrink-0 items-center rounded-full px-4 text-[0.9375rem] font-medium whitespace-nowrap transition-colors',
-                    isActive ? 'text-on-primary' : 'bg-surface-alt text-heading hover:bg-border',
-                  )}
+                  className={cn('category-chip', isActive && 'category-chip-active')}
                 >
-                  {isActive ? (
-                    <motion.span
-                      layoutId="category-chip"
-                      className="absolute inset-0 rounded-full bg-primary"
-                      transition={{ type: 'spring', stiffness: 520, damping: 42 }}
-                    />
-                  ) : null}
-                  <span className="relative">{item.name}</span>
+                  <span className="category-chip-icon" aria-hidden>
+                    <Icon name={item.icon} className="size-5" strokeWidth={1.75} />
+                  </span>
+                  <span className="max-w-40 whitespace-normal text-left leading-tight">{item.name}</span>
                 </button>
               );
             })}
           </div>
+          <button
+            type="button"
+            onClick={() => setPickerOpen(true)}
+            className="category-picker-trigger"
+            aria-label={t.menu.allCategories}
+            aria-haspopup="dialog"
+            aria-expanded={pickerOpen}
+            title={t.menu.allCategories}
+          >
+            <LayoutGrid className="size-5" strokeWidth={1.75} aria-hidden />
+          </button>
         </nav>
-      </LayoutGroup>
-    </div>
+      </div>
+      <Sheet open={pickerOpen} onClose={() => setPickerOpen(false)} title={t.menu.allCategories}>
+        <p className="mb-5 text-[0.9375rem] text-muted">{t.menu.chooseCategory}</p>
+        <div className="grid grid-cols-2 gap-2.5">
+          {items.map((item) => {
+            const isActive = item.anchor === activeAnchor;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                aria-current={isActive ? 'true' : undefined}
+                className={cn('category-picker-item', isActive && 'category-picker-item-active')}
+                onClick={() => {
+                  setPickerOpen(false);
+                  // Wait for the sheet to release its body scroll lock.
+                  window.requestAnimationFrame(() => onSelect(item.anchor));
+                }}
+              >
+                <span className="mb-3 flex w-full items-center justify-between">
+                  <span className="category-picker-icon"><Icon name={item.icon} className="size-6" strokeWidth={1.5} aria-hidden /></span>
+                  {isActive ? <Check className="size-4 text-primary" aria-hidden /> : null}
+                </span>
+                <span className="font-semibold leading-snug">{item.name}</span>
+                <span className="mt-1 text-[0.8125rem] text-muted">{t.menu.productCount(item.count)}</span>
+              </button>
+            );
+          })}
+        </div>
+      </Sheet>
+    </>
   );
 }

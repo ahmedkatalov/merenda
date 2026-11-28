@@ -16,7 +16,7 @@ interface Props {
 export function Stepper({ value, min = 1, max = 99, onChange, size = 'md', removable, className }: Props) {
   const btn = cn(
     'inline-flex items-center justify-center rounded-[calc(var(--radius-button)-2px)] text-heading transition-colors hover:bg-surface-alt active:bg-border disabled:opacity-40',
-    size === 'md' ? 'size-10' : 'size-8',
+    size === 'md' ? 'size-11' : 'size-11 md:size-8',
   );
   const atMin = value <= min;
   return (

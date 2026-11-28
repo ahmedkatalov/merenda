@@ -10,6 +10,7 @@ import { scrollToElement } from '@/lib/scroll';
 import { CategoryBlock } from '@/features/menu/CategoryBlock';
 import { CategoryNav } from '@/features/menu/CategoryNav';
 import { MenuTabs } from '@/features/menu/MenuTabs';
+import { categoryIcon } from '@/features/menu/categoryIcon';
 import { useScrollSpy } from '@/features/menu/hooks/useScrollSpy';
 import { categoryAnchor, gridColumns, visibleMenus } from '@/features/menu/visibility';
 import { useOrdering } from '@/features/order/ordering';
@@ -55,6 +56,13 @@ export function MenuSection({ section, anchorId }: { section: PageSection; ancho
   const anchors = useMemo(() => (active ? active.categories.map((c) => categoryAnchor(c.category.id)) : []), [active]);
   const spyActive = useScrollSpy(anchors, s.showCategoryNav);
   const columns = gridColumns(s);
+  const categoryItems = useMemo(() => active ? active.categories.map((c) => ({
+    id: c.category.id,
+    anchor: categoryAnchor(c.category.id),
+    name: c.category.name,
+    icon: categoryIcon(c.category.name, c.category.slug, active.menu.icon || 'utensils'),
+    count: c.products.length,
+  })) : [], [active]);
 
   const onSelectCategory = (anchor: string): void => scrollToElement(document.getElementById(anchor), 1);
 
@@ -88,7 +96,7 @@ export function MenuSection({ section, anchorId }: { section: PageSection; ancho
         ) : null}
         {s.showCategoryNav ? (
           <CategoryNav
-            items={active.categories.map((c) => ({ id: c.category.id, anchor: categoryAnchor(c.category.id), name: c.category.name }))}
+            items={categoryItems}
             activeAnchor={spyActive}
             onSelect={onSelectCategory}
           />
