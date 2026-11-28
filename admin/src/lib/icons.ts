@@ -1,4 +1,6 @@
 import {
+  createLucideIcon,
+  type IconNode,
   Apple,
   Beef,
   Beer,
@@ -40,9 +42,16 @@ import {
   Wine,
   LayoutGrid,
 } from 'lucide-react';
+import { FOOD_ICON_PATHS } from '@merenda/shared';
+
+const FOOD_ICONS = Object.fromEntries(Object.entries(FOOD_ICON_PATHS).map(([name, paths]) => [
+  name,
+  createLucideIcon(name, paths.map((d, i): IconNode[number] => ['path', { d, key: String(i) }])),
+]));
 
 /** Lucide icons referenced by name from data (sections, menu icons). */
 export const ICONS_BY_NAME: Record<string, LucideIcon> = {
+  ...FOOD_ICONS,
   utensils: Utensils,
   coffee: Coffee,
   wine: Wine,
@@ -83,7 +92,7 @@ export const ICONS_BY_NAME: Record<string, LucideIcon> = {
   sparkles: Sparkles,
 };
 
-export const MENU_ICON_SUGGESTIONS = ['utensils', 'coffee', 'wine', 'beer', 'martini', 'cup-soda', 'cake-slice', 'pizza', 'salad', 'soup', 'croissant', 'egg-fried'];
+export const MENU_ICON_SUGGESTIONS = ['utensils', 'coffee', 'burger', 'hot-dog', 'french-fries', 'sandwich', 'wine', 'beer', 'martini', 'cup-soda', 'cake-slice', 'pizza', 'salad', 'soup', 'croissant', 'egg-fried'];
 
 export function iconByName(name: string | undefined | null, fallback: LucideIcon = LayoutGrid): LucideIcon {
   if (!name) return fallback;

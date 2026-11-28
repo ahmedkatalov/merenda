@@ -1,0 +1,376 @@
+{
+  "menu": {
+    "slug": "kitchen",
+    "name": "Кухня"
+  },
+  "products": [
+    {
+      "id": "d0394bd0-094a-502b-a2a8-1dcc1b39ce56",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "classic-beef-burger",
+      "name": "Классический бургер",
+      "description": "Булочка с кунжутом, говяжья котлета, салат, томат, маринованный огурец, лук, бургерный соус",
+      "priceMinor": 39000,
+      "sortOrder": 0,
+      "file": "fast-food-burgers-classic-beef-burger",
+      "group": "Бургеры",
+      "groupSlug": "burgers",
+      "matchAliases": [
+        "burger",
+        "burgerklassicheskiy",
+        "classicbeefburger",
+        "classicburger",
+        "klassicheskiyburger",
+        "бургерклассический",
+        "гамбургер",
+        "классическийбургер",
+        "классическийгамбургер"
+      ]
+    },
+    {
+      "id": "a80c347e-c704-5a87-a52d-e6fd1acf02cc",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "cheeseburger",
+      "name": "Чизбургер",
+      "description": "Булочка с кунжутом, говяжья котлета, чеддер, салат, томат, маринованный огурец, бургерный соус",
+      "priceMinor": 43000,
+      "sortOrder": 1,
+      "file": "fast-food-burgers-cheeseburger",
+      "group": "Бургеры",
+      "groupSlug": "burgers",
+      "matchAliases": [
+        "cheeseburger",
+        "chizburger",
+        "бургерссыром",
+        "чизбургер"
+      ]
+    },
+    {
+      "id": "4e555039-976d-5c8f-b3b9-e5a959e6de29",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "double-cheeseburger",
+      "name": "Двойной чизбургер",
+      "description": "Булочка с кунжутом, две говяжьи котлеты, двойной чеддер, маринованный огурец, лук, бургерный соус",
+      "priceMinor": 57000,
+      "sortOrder": 2,
+      "file": "fast-food-burgers-double-cheeseburger",
+      "group": "Бургеры",
+      "groupSlug": "burgers",
+      "matchAliases": [
+        "doublecheeseburger",
+        "dvoynoychizburger",
+        "двойнойчизбургер"
+      ]
+    },
+    {
+      "id": "84bbc445-e5f5-5fd2-a5df-a0ca72f39e3e",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "chicken-burger",
+      "name": "Чикенбургер",
+      "description": "Булочка с кунжутом, куриное филе в хрустящей панировке, салат, томат, чесночный соус",
+      "priceMinor": 37000,
+      "sortOrder": 3,
+      "file": "fast-food-burgers-chicken-burger",
+      "group": "Бургеры",
+      "groupSlug": "burgers",
+      "matchAliases": [
+        "chickenburger",
+        "chikenburger",
+        "бургерскурицей",
+        "куриныйбургер",
+        "чикенбургер"
+      ]
+    },
+    {
+      "id": "b6e323ab-8b41-5824-a295-f3564412d49a",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "bbq-burger",
+      "name": "Бургер BBQ",
+      "description": "Булочка с кунжутом, говяжья котлета, чеддер, жареный лук, маринованный огурец, соус BBQ",
+      "priceMinor": 49000,
+      "sortOrder": 4,
+      "file": "fast-food-burgers-bbq-burger",
+      "group": "Бургеры",
+      "groupSlug": "burgers",
+      "matchAliases": [
+        "bbqburger",
+        "bbqбургер",
+        "burgerbbq",
+        "бургерbbq"
+      ]
+    },
+    {
+      "id": "494560c7-44dc-546a-9b10-0eab46468e33",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "classic-hot-dog",
+      "name": "Хот-дог классический",
+      "description": "Мягкая булочка, говяжья сосиска, маринованный огурец, хрустящий лук, кетчуп, горчица",
+      "priceMinor": 24000,
+      "sortOrder": 0,
+      "file": "fast-food-hot-dogs-classic-hot-dog",
+      "group": "Хот-доги",
+      "groupSlug": "hot-dogs",
+      "matchAliases": [
+        "classichotdog",
+        "hotdog",
+        "hotdogklassicheskiy",
+        "классическийхотдог",
+        "хотдог",
+        "хотдогклассический"
+      ]
+    },
+    {
+      "id": "20145e55-e8cc-57f6-8837-034a1aca2497",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "cheese-hot-dog",
+      "name": "Хот-дог сырный",
+      "description": "Мягкая булочка, говяжья сосиска, чеддер, сырный соус, хрустящий лук",
+      "priceMinor": 28000,
+      "sortOrder": 1,
+      "file": "fast-food-hot-dogs-cheese-hot-dog",
+      "group": "Хот-доги",
+      "groupSlug": "hot-dogs",
+      "matchAliases": [
+        "cheesehotdog",
+        "hotdogsyrnyy",
+        "сырныйхотдог",
+        "хотдогссыром",
+        "хотдогсырный"
+      ]
+    },
+    {
+      "id": "d1bade34-6259-5573-945f-1ef8ff752cd7",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "spicy-hot-dog",
+      "name": "Хот-дог острый",
+      "description": "Мягкая булочка, говяжья сосиска, халапеньо, маринованный огурец, хрустящий лук, острый томатный соус",
+      "priceMinor": 29000,
+      "sortOrder": 2,
+      "file": "fast-food-hot-dogs-spicy-hot-dog",
+      "group": "Хот-доги",
+      "groupSlug": "hot-dogs",
+      "matchAliases": [
+        "hotdogostryy",
+        "spicyhotdog",
+        "острыйхотдог",
+        "хотдогострый"
+      ]
+    },
+    {
+      "id": "630cd7a0-fd1f-5e61-bfb7-dfdc50b5b5e6",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "chicken-shawarma",
+      "name": "Шаурма с курицей",
+      "description": "Тонкий лаваш, курица гриль, капуста, томат, огурец, чесночный соус",
+      "priceMinor": 30000,
+      "sortOrder": 0,
+      "file": "fast-food-shawarma-rolls-chicken-shawarma",
+      "group": "Шаурма и роллы",
+      "groupSlug": "shawarma-rolls",
+      "matchAliases": [
+        "chickenshawarma",
+        "shaurmaskuritsey",
+        "куринаяшаурма",
+        "шавермаскурицей",
+        "шаурмаскурицей"
+      ]
+    },
+    {
+      "id": "a525c961-ecff-58e0-ac58-61ae8a3bdca1",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "beef-shawarma",
+      "name": "Шаурма с говядиной",
+      "description": "Тонкий лаваш, говядина гриль, капуста, томат, маринованный огурец, томатный и чесночный соусы",
+      "priceMinor": 35000,
+      "sortOrder": 1,
+      "file": "fast-food-shawarma-rolls-beef-shawarma",
+      "group": "Шаурма и роллы",
+      "groupSlug": "shawarma-rolls",
+      "matchAliases": [
+        "beefshawarma",
+        "shaurmasgovyadinoy",
+        "говяжьяшаурма",
+        "шавермасговядиной",
+        "шаурмасговядиной"
+      ]
+    },
+    {
+      "id": "83864e22-4210-5b01-b10d-6cb03da050db",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "caesar-wrap",
+      "name": "Цезарь-ролл",
+      "description": "Тонкий лаваш, куриное филе, салат романо, томат, пармезан, соус цезарь",
+      "priceMinor": 33000,
+      "sortOrder": 2,
+      "file": "fast-food-shawarma-rolls-caesar-wrap",
+      "group": "Шаурма и роллы",
+      "groupSlug": "shawarma-rolls",
+      "matchAliases": [
+        "caesarwrap",
+        "tsezarroll",
+        "роллцезарь",
+        "цезарьролл"
+      ]
+    },
+    {
+      "id": "d527113e-576e-54c5-a4ec-ab1c2b305678",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "french-fries",
+      "name": "Картофель фри",
+      "description": "Хрустящий картофель фри с солью, томатный соус отдельно",
+      "priceMinor": 16000,
+      "sortOrder": 0,
+      "file": "fast-food-snacks-french-fries",
+      "group": "Закуски",
+      "groupSlug": "snacks",
+      "matchAliases": [
+        "frenchfries",
+        "kartofelfri",
+        "картофельфри",
+        "фри"
+      ]
+    },
+    {
+      "id": "9805a0f9-4012-563e-af78-640c6b3b4698",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "potato-wedges",
+      "name": "Картофельные дольки",
+      "description": "Запечённые картофельные дольки с паприкой и травами, чесночный соус отдельно",
+      "priceMinor": 18000,
+      "sortOrder": 1,
+      "file": "fast-food-snacks-potato-wedges",
+      "group": "Закуски",
+      "groupSlug": "snacks",
+      "matchAliases": [
+        "kartofelpoderevenski",
+        "potatowedges",
+        "картофельныедольки",
+        "картофельподеревенски",
+        "картошкаподеревенски"
+      ]
+    },
+    {
+      "id": "61f38ca2-88a5-50c0-9e2a-621477c44741",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "chicken-nuggets",
+      "name": "Куриные наггетсы, 6 шт.",
+      "description": "Шесть кусочков куриного филе в хрустящей панировке, соус BBQ отдельно",
+      "priceMinor": 25000,
+      "sortOrder": 2,
+      "file": "fast-food-snacks-chicken-nuggets",
+      "group": "Закуски",
+      "groupSlug": "snacks",
+      "matchAliases": [
+        "chickennuggets",
+        "kurinyenaggetsy",
+        "куриныенаггетсы",
+        "куриныенаггетсы6шт",
+        "наггетсы"
+      ]
+    },
+    {
+      "id": "e5b4efd8-782c-5b0d-a580-1e03524e3574",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "mozzarella-sticks",
+      "name": "Сырные палочки, 6 шт.",
+      "description": "Шесть палочек из моцареллы в хрустящей панировке, томатный соус отдельно",
+      "priceMinor": 29000,
+      "sortOrder": 3,
+      "file": "fast-food-snacks-mozzarella-sticks",
+      "group": "Закуски",
+      "groupSlug": "snacks",
+      "matchAliases": [
+        "mozzarellasticks",
+        "syrnyepalochki",
+        "сырныепалочки",
+        "сырныепалочки6шт"
+      ]
+    },
+    {
+      "id": "66f676ae-e580-5fa8-bebe-f89cda7986a1",
+      "categoryId": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+      "category": "Фастфуд",
+      "categorySlug": "fast-food",
+      "slug": "onion-rings",
+      "name": "Луковые кольца",
+      "description": "Луковые кольца в хрустящем кляре, чесночный соус отдельно",
+      "priceMinor": 19000,
+      "sortOrder": 4,
+      "file": "fast-food-snacks-onion-rings",
+      "group": "Закуски",
+      "groupSlug": "snacks",
+      "matchAliases": [
+        "lukovyekoltsa",
+        "onionrings",
+        "луковыекольца"
+      ]
+    }
+  ],
+  "prices": "Suggested starting prices in RUB; editable in the admin before publication.",
+  "groups": [
+    {
+      "id": "440e2aac-b90d-54d7-ad6b-9881d371092c",
+      "slug": "burgers",
+      "name": "Бургеры",
+      "description": "С говядиной и курицей, на поджаренной булочке",
+      "sortOrder": 0
+    },
+    {
+      "id": "53e524b7-5084-5303-b716-ea6aad00a9dc",
+      "slug": "hot-dogs",
+      "name": "Хот-доги",
+      "description": "Говяжья сосиска, мягкая булочка и соусы",
+      "sortOrder": 1
+    },
+    {
+      "id": "e0b9205d-a21e-5011-a72e-09d4bcdd6933",
+      "slug": "shawarma-rolls",
+      "name": "Шаурма и роллы",
+      "description": "Горячие роллы в тонком поджаренном лаваше",
+      "sortOrder": 2
+    },
+    {
+      "id": "a1968d5d-611c-500b-867e-ffe57bd067cc",
+      "slug": "snacks",
+      "name": "Закуски",
+      "description": "К бургеру, хот-догу или просто перекусить",
+      "sortOrder": 3
+    }
+  ],
+  "category": {
+    "id": "503f351a-f166-5ba2-9bc5-36792d9b5ad1",
+    "slug": "fast-food",
+    "name": "Фастфуд",
+    "description": "Бургеры, хот-доги, шаурма и горячие закуски"
+  }
+}

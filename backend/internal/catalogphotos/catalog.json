@@ -1276,6 +1276,337 @@
       "height": 933,
       "size": 221568,
       "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual product photo for the Merenda cafe menu. Unified series art direction: a single matte warm-ivory ceramic plate or shallow bowl on a pale warm-beige limestone tabletop, no tablecloth. Soft natural window light from upper left, gentle shadows to lower right, restrained warm-neutral color grading, 70mm commercial food photography at a 45-degree overhead three-quarter angle. Centered complete vessel with generous margins, all food within center square crop. Believable single cafe portion with precise appetizing ingredient texture. For drinks use a clear glass or matching ivory cup appropriate to the item. No hands, text, logos, watermark, cutlery, decorative scattered ingredients or unrelated food. Dips in tiny matching ramekins only when part of the recipe. Subject: Медовик. Menu category: Десерты. Ingredients/description: Домашний медовый торт со сметанным кремом. A single cafe slice of the named cake on the same matte warm-ivory plate; realistic fine layers and natural texture. No whole cake or extra desserts."
+    },
+    {
+      "id": "d0394bd0-094a-502b-a2a8-1dcc1b39ce56",
+      "name": "Классический бургер",
+      "slug": "classic-beef-burger",
+      "category": "Фастфуд",
+      "description": "Булочка с кунжутом, говяжья котлета, салат, томат, маринованный огурец, лук, бургерный соус",
+      "mediaId": "9462daa3-b5cd-52f4-95f1-582aa5d0dcb8",
+      "path": "catalog-v1/fast-food-burgers-classic-beef-burger.webp",
+      "thumbPath": "catalog-v1/fast-food-burgers-classic-beef-burger-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 195130,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Классический бургер. Exact recipe: Булочка с кунжутом, говяжья котлета, салат, томат, маринованный огурец, лук, бургерный соус. ONE burger with a single beef patty, sesame bun, lettuce, tomato, pickles, onion and burger sauce. NO cheese, no fries.",
+      "matchAliases": [
+        "burger",
+        "burgerklassicheskiy",
+        "classicbeefburger",
+        "classicburger",
+        "klassicheskiyburger",
+        "бургерклассический",
+        "гамбургер",
+        "классическийбургер",
+        "классическийгамбургер"
+      ]
+    },
+    {
+      "id": "a80c347e-c704-5a87-a52d-e6fd1acf02cc",
+      "name": "Чизбургер",
+      "slug": "cheeseburger",
+      "category": "Фастфуд",
+      "description": "Булочка с кунжутом, говяжья котлета, чеддер, салат, томат, маринованный огурец, бургерный соус",
+      "mediaId": "8c7635e6-cfe2-5113-bfa5-81df873e8243",
+      "path": "catalog-v1/fast-food-burgers-cheeseburger.webp",
+      "thumbPath": "catalog-v1/fast-food-burgers-cheeseburger-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 174492,
+      "prompt": "Use case: photorealistic-natural. Asset: one high-resolution landscape 3:2 cafe menu photograph. The reference image is the EXACT environment/style reference: retain its pale warm limestone tabletop, warm-white matte ceramic plate, soft natural light from upper left, warm neutral color balance and calm cafe setting. Change the food to ONE ordinary cafe CHEESEBURGER: toasted sesame bun, one hand-formed grilled beef patty, one naturally melted cheddar slice, lettuce, tomato slice, pickle slices, a little burger sauce. No side dish. Food should look like a real freshly prepared cafe serving photographed on a good camera, not an advertisement render: modest normal portion, gently uneven bun, slightly irregular patty edges, relaxed non-perfect layers, realistic toasted bread pores and meat texture, restrained moisture and cheese, natural non-uniform ingredients. No plastic shine, no dramatic cheese drips, no giant burger tower, no oversaturation or synthetic sharpening. A 45-degree three-quarter camera angle lets the filling be visible. Entire plate inside frame with generous margins, food kept within central square crop. Do not change the surrounding style. No extra props, hands, cutlery, branded wrappers, labels, text or watermark.",
+      "matchAliases": [
+        "cheeseburger",
+        "chizburger",
+        "бургерссыром",
+        "чизбургер"
+      ]
+    },
+    {
+      "id": "4e555039-976d-5c8f-b3b9-e5a959e6de29",
+      "name": "Двойной чизбургер",
+      "slug": "double-cheeseburger",
+      "category": "Фастфуд",
+      "description": "Булочка с кунжутом, две говяжьи котлеты, двойной чеддер, маринованный огурец, лук, бургерный соус",
+      "mediaId": "628d091d-3d99-5137-9b71-9d2f4b4fc044",
+      "path": "catalog-v1/fast-food-burgers-double-cheeseburger.webp",
+      "thumbPath": "catalog-v1/fast-food-burgers-double-cheeseburger-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 192158,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Двойной чизбургер. Exact recipe: Булочка с кунжутом, две говяжьи котлеты, двойной чеддер, маринованный огурец, лук, бургерный соус. ONE normal-sized double cheeseburger with TWO modest beef patties, two naturally melted cheddar slices, pickles, onion and burger sauce, sesame bun. No giant tower.",
+      "matchAliases": [
+        "doublecheeseburger",
+        "dvoynoychizburger",
+        "двойнойчизбургер"
+      ]
+    },
+    {
+      "id": "84bbc445-e5f5-5fd2-a5df-a0ca72f39e3e",
+      "name": "Чикенбургер",
+      "slug": "chicken-burger",
+      "category": "Фастфуд",
+      "description": "Булочка с кунжутом, куриное филе в хрустящей панировке, салат, томат, чесночный соус",
+      "mediaId": "0e2181e7-ea94-5574-9c5a-41b87236931f",
+      "path": "catalog-v1/fast-food-burgers-chicken-burger.webp",
+      "thumbPath": "catalog-v1/fast-food-burgers-chicken-burger-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 213234,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Чикенбургер. Exact recipe: Булочка с кунжутом, куриное филе в хрустящей панировке, салат, томат, чесночный соус. ONE chicken burger with crispy breaded chicken fillet, lettuce, tomato, garlic sauce and sesame bun. No beef and no cheese.",
+      "matchAliases": [
+        "chickenburger",
+        "chikenburger",
+        "бургерскурицей",
+        "куриныйбургер",
+        "чикенбургер"
+      ]
+    },
+    {
+      "id": "b6e323ab-8b41-5824-a295-f3564412d49a",
+      "name": "Бургер BBQ",
+      "slug": "bbq-burger",
+      "category": "Фастфуд",
+      "description": "Булочка с кунжутом, говяжья котлета, чеддер, жареный лук, маринованный огурец, соус BBQ",
+      "mediaId": "1548c5f1-1ca9-57b4-b5fc-540e9d5dce6d",
+      "path": "catalog-v1/fast-food-burgers-bbq-burger.webp",
+      "thumbPath": "catalog-v1/fast-food-burgers-bbq-burger-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 221666,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Бургер BBQ. Exact recipe: Булочка с кунжутом, говяжья котлета, чеддер, жареный лук, маринованный огурец, соус BBQ. ONE beef burger with cheddar, fried onions, pickles and BBQ sauce on sesame bun. NO bacon, no extra sides.",
+      "matchAliases": [
+        "bbqburger",
+        "bbqбургер",
+        "burgerbbq",
+        "бургерbbq"
+      ]
+    },
+    {
+      "id": "494560c7-44dc-546a-9b10-0eab46468e33",
+      "name": "Хот-дог классический",
+      "slug": "classic-hot-dog",
+      "category": "Фастфуд",
+      "description": "Мягкая булочка, говяжья сосиска, маринованный огурец, хрустящий лук, кетчуп, горчица",
+      "mediaId": "024fa079-3601-5a63-8298-42928faa28df",
+      "path": "catalog-v1/fast-food-hot-dogs-classic-hot-dog.webp",
+      "thumbPath": "catalog-v1/fast-food-hot-dogs-classic-hot-dog-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 189466,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Хот-дог классический. Exact recipe: Мягкая булочка, говяжья сосиска, маринованный огурец, хрустящий лук, кетчуп, горчица. ONE hot dog with a beef sausage in a soft split bun, chopped pickles, crispy onions, a little ketchup and mustard. Natural irregular dressing, not a perfect graphic zigzag.",
+      "matchAliases": [
+        "classichotdog",
+        "hotdog",
+        "hotdogklassicheskiy",
+        "классическийхотдог",
+        "хотдог",
+        "хотдогклассический"
+      ]
+    },
+    {
+      "id": "20145e55-e8cc-57f6-8837-034a1aca2497",
+      "name": "Хот-дог сырный",
+      "slug": "cheese-hot-dog",
+      "category": "Фастфуд",
+      "description": "Мягкая булочка, говяжья сосиска, чеддер, сырный соус, хрустящий лук",
+      "mediaId": "017e736d-688d-5496-a697-d63a850cbac3",
+      "path": "catalog-v1/fast-food-hot-dogs-cheese-hot-dog.webp",
+      "thumbPath": "catalog-v1/fast-food-hot-dogs-cheese-hot-dog-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 196988,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Хот-дог сырный. Exact recipe: Мягкая булочка, говяжья сосиска, чеддер, сырный соус, хрустящий лук. ONE hot dog with beef sausage, cheddar, modest cheese sauce and crispy onions. No unrelated vegetables or side dishes.",
+      "matchAliases": [
+        "cheesehotdog",
+        "hotdogsyrnyy",
+        "сырныйхотдог",
+        "хотдогссыром",
+        "хотдогсырный"
+      ]
+    },
+    {
+      "id": "d1bade34-6259-5573-945f-1ef8ff752cd7",
+      "name": "Хот-дог острый",
+      "slug": "spicy-hot-dog",
+      "category": "Фастфуд",
+      "description": "Мягкая булочка, говяжья сосиска, халапеньо, маринованный огурец, хрустящий лук, острый томатный соус",
+      "mediaId": "8b1f19cb-b08e-5727-967d-1673fbcc0bfc",
+      "path": "catalog-v1/fast-food-hot-dogs-spicy-hot-dog.webp",
+      "thumbPath": "catalog-v1/fast-food-hot-dogs-spicy-hot-dog-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 191618,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Хот-дог острый. Exact recipe: Мягкая булочка, говяжья сосиска, халапеньо, маринованный огурец, хрустящий лук, острый томатный соус. ONE hot dog with beef sausage, jalapeno slices, chopped pickles, crispy onions and a little spicy tomato sauce. No cheese.",
+      "matchAliases": [
+        "hotdogostryy",
+        "spicyhotdog",
+        "острыйхотдог",
+        "хотдогострый"
+      ]
+    },
+    {
+      "id": "630cd7a0-fd1f-5e61-bfb7-dfdc50b5b5e6",
+      "name": "Шаурма с курицей",
+      "slug": "chicken-shawarma",
+      "category": "Фастфуд",
+      "description": "Тонкий лаваш, курица гриль, капуста, томат, огурец, чесночный соус",
+      "mediaId": "5b7a3310-9a49-5bf2-a60b-ba385081e5ee",
+      "path": "catalog-v1/fast-food-shawarma-rolls-chicken-shawarma.webp",
+      "thumbPath": "catalog-v1/fast-food-shawarma-rolls-chicken-shawarma-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 203028,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Шаурма с курицей. Exact recipe: Тонкий лаваш, курица гриль, капуста, томат, огурец, чесночный соус. ONE chicken shawarma in thin lightly grilled lavash, sliced diagonally into TWO halves to show chicken, cabbage, tomato, cucumber and garlic sauce. The two halves together are ONE serving. Not a sandwich bun.",
+      "matchAliases": [
+        "chickenshawarma",
+        "shaurmaskuritsey",
+        "куринаяшаурма",
+        "шавермаскурицей",
+        "шаурмаскурицей"
+      ]
+    },
+    {
+      "id": "a525c961-ecff-58e0-ac58-61ae8a3bdca1",
+      "name": "Шаурма с говядиной",
+      "slug": "beef-shawarma",
+      "category": "Фастфуд",
+      "description": "Тонкий лаваш, говядина гриль, капуста, томат, маринованный огурец, томатный и чесночный соусы",
+      "mediaId": "e3c8a94a-843c-5a17-9eca-278e2f495f2c",
+      "path": "catalog-v1/fast-food-shawarma-rolls-beef-shawarma.webp",
+      "thumbPath": "catalog-v1/fast-food-shawarma-rolls-beef-shawarma-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 218178,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Шаурма с говядиной. Exact recipe: Тонкий лаваш, говядина гриль, капуста, томат, маринованный огурец, томатный и чесночный соусы. ONE beef shawarma in thin lightly grilled lavash, diagonally cut into two halves showing beef, cabbage, tomato, pickles, tomato and garlic sauces. Not chicken, not a bread bun.",
+      "matchAliases": [
+        "beefshawarma",
+        "shaurmasgovyadinoy",
+        "говяжьяшаурма",
+        "шавермасговядиной",
+        "шаурмасговядиной"
+      ]
+    },
+    {
+      "id": "83864e22-4210-5b01-b10d-6cb03da050db",
+      "name": "Цезарь-ролл",
+      "slug": "caesar-wrap",
+      "category": "Фастфуд",
+      "description": "Тонкий лаваш, куриное филе, салат романо, томат, пармезан, соус цезарь",
+      "mediaId": "1d90b7f3-93fb-59de-88a9-d6736ea1859c",
+      "path": "catalog-v1/fast-food-shawarma-rolls-caesar-wrap.webp",
+      "thumbPath": "catalog-v1/fast-food-shawarma-rolls-caesar-wrap-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 214636,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Цезарь-ролл. Exact recipe: Тонкий лаваш, куриное филе, салат романо, томат, пармезан, соус цезарь. ONE Caesar chicken wrap in thin lightly grilled lavash, cut diagonally into two halves showing chicken, romaine lettuce, tomato, Parmesan and Caesar dressing. No crouton pile outside.",
+      "matchAliases": [
+        "caesarwrap",
+        "tsezarroll",
+        "роллцезарь",
+        "цезарьролл"
+      ]
+    },
+    {
+      "id": "d527113e-576e-54c5-a4ec-ab1c2b305678",
+      "name": "Картофель фри",
+      "slug": "french-fries",
+      "category": "Фастфуд",
+      "description": "Хрустящий картофель фри с солью, томатный соус отдельно",
+      "mediaId": "ecdc2dff-79a2-5953-9d21-2187bf15dd2a",
+      "path": "catalog-v1/fast-food-snacks-french-fries.webp",
+      "thumbPath": "catalog-v1/fast-food-snacks-french-fries-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 213258,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Картофель фри. Exact recipe: Хрустящий картофель фри с солью, томатный соус отдельно. A modest serving of ordinary hand-cut-looking French fries, naturally varied golden browning, a small white ramekin of ketchup. Not perfectly identical fries.",
+      "matchAliases": [
+        "frenchfries",
+        "kartofelfri",
+        "картофельфри",
+        "фри"
+      ]
+    },
+    {
+      "id": "9805a0f9-4012-563e-af78-640c6b3b4698",
+      "name": "Картофельные дольки",
+      "slug": "potato-wedges",
+      "category": "Фастфуд",
+      "description": "Запечённые картофельные дольки с паприкой и травами, чесночный соус отдельно",
+      "mediaId": "60e8ce2e-cf10-548a-8de0-470af2c9c6ba",
+      "path": "catalog-v1/fast-food-snacks-potato-wedges.webp",
+      "thumbPath": "catalog-v1/fast-food-snacks-potato-wedges-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 216838,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Картофельные дольки. Exact recipe: Запечённые картофельные дольки с паприкой и травами, чесночный соус отдельно. A modest portion of rustic oven-roasted skin-on potato wedges with paprika and herbs, a tiny white ramekin of garlic sauce.",
+      "matchAliases": [
+        "kartofelpoderevenski",
+        "potatowedges",
+        "картофельныедольки",
+        "картофельподеревенски",
+        "картошкаподеревенски"
+      ]
+    },
+    {
+      "id": "61f38ca2-88a5-50c0-9e2a-621477c44741",
+      "name": "Куриные наггетсы, 6 шт.",
+      "slug": "chicken-nuggets",
+      "category": "Фастфуд",
+      "description": "Шесть кусочков куриного филе в хрустящей панировке, соус BBQ отдельно",
+      "mediaId": "fa346637-42fa-5881-ae45-29731edabbff",
+      "path": "catalog-v1/fast-food-snacks-chicken-nuggets.webp",
+      "thumbPath": "catalog-v1/fast-food-snacks-chicken-nuggets-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 205146,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Куриные наггетсы, 6 шт.. Exact recipe: Шесть кусочков куриного филе в хрустящей панировке, соус BBQ отдельно. Exactly SIX modest pieces of golden breaded chicken nuggets in an informal arrangement, natural varied shapes and crumb texture, with a tiny white ramekin of brown BBQ sauce.",
+      "matchAliases": [
+        "chickennuggets",
+        "kurinyenaggetsy",
+        "куриныенаггетсы",
+        "куриныенаггетсы6шт",
+        "наггетсы"
+      ]
+    },
+    {
+      "id": "e5b4efd8-782c-5b0d-a580-1e03524e3574",
+      "name": "Сырные палочки, 6 шт.",
+      "slug": "mozzarella-sticks",
+      "category": "Фастфуд",
+      "description": "Шесть палочек из моцареллы в хрустящей панировке, томатный соус отдельно",
+      "mediaId": "95ab277e-c64b-5575-bf7e-01e92290dda6",
+      "path": "catalog-v1/fast-food-snacks-mozzarella-sticks.webp",
+      "thumbPath": "catalog-v1/fast-food-snacks-mozzarella-sticks-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 228198,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Сырные палочки, 6 шт.. Exact recipe: Шесть палочек из моцареллы в хрустящей панировке, томатный соус отдельно. SIX breaded mozzarella sticks, five intact and one cut open to show white soft cheese, natural breadcrumbs. No impossible cheese stretching. Small white ramekin of tomato sauce.",
+      "matchAliases": [
+        "mozzarellasticks",
+        "syrnyepalochki",
+        "сырныепалочки",
+        "сырныепалочки6шт"
+      ]
+    },
+    {
+      "id": "66f676ae-e580-5fa8-bebe-f89cda7986a1",
+      "name": "Луковые кольца",
+      "slug": "onion-rings",
+      "category": "Фастфуд",
+      "description": "Луковые кольца в хрустящем кляре, чесночный соус отдельно",
+      "mediaId": "6811c8eb-ee97-59f6-8a19-00043d57dd7a",
+      "path": "catalog-v1/fast-food-snacks-onion-rings.webp",
+      "thumbPath": "catalog-v1/fast-food-snacks-onion-rings-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 218042,
+      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Луковые кольца. Exact recipe: Луковые кольца в хрустящем кляре, чесночный соус отдельно. A modest serving of golden crispy onion rings, naturally different diameters and slightly uneven batter, with a tiny white ramekin of garlic sauce.",
+      "matchAliases": [
+        "lukovyekoltsa",
+        "onionrings",
+        "луковыекольца"
+      ]
     }
   ]
 }

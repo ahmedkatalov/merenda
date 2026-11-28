@@ -1,5 +1,5 @@
 /**
- * Curated Lucide icon names available to the owner (menu icons, "about" features).
+ * Curated icon names in the Lucide stroke style (menu icons, "about" features).
  * Both the site (static imports, tree-shaken) and the admin (icon picker) use this list,
  * so the public bundle never has to ship the whole icon set.
  */
@@ -16,6 +16,9 @@ export const ICON_OPTIONS: IconOption[] = [
   { name: 'soup', label: 'Суп', group: 'Еда' },
   { name: 'salad', label: 'Салат', group: 'Еда' },
   { name: 'sandwich', label: 'Сэндвич', group: 'Еда' },
+  { name: 'burger', label: 'Бургер', group: 'Еда' },
+  { name: 'hot-dog', label: 'Хот-дог', group: 'Еда' },
+  { name: 'french-fries', label: 'Картофель фри', group: 'Еда' },
   { name: 'pizza', label: 'Пицца', group: 'Еда' },
   { name: 'egg-fried', label: 'Яичница', group: 'Еда' },
   { name: 'egg', label: 'Яйцо', group: 'Еда' },
@@ -107,6 +110,29 @@ export const ICON_OPTIONS: IconOption[] = [
 ];
 
 export const ICON_NAMES: string[] = ICON_OPTIONS.map((i) => i.name);
+
+/** Shared 24×24 path data keeps the site and CMS food icons identical. */
+export const FOOD_ICON_PATHS: Record<string, string[]> = {
+  burger: [
+    'M4 10a8 8 0 0 1 16 0Z',
+    'm3 12 3 2 3-2 3 2 3-2 3 2 3-2',
+    'M3 16h18',
+    'M4 19h16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z',
+    'M9 6h.01M15 6h.01',
+  ],
+  'hot-dog': [
+    'm6.5 13.5 7-7a2.8 2.8 0 0 1 4 4l-7 7a2.8 2.8 0 0 1-4-4Z',
+    'm5 11.5-1 1a5.3 5.3 0 0 0 7.5 7.5l1-1',
+    'm11 5 1-1a5.3 5.3 0 0 1 7.5 7.5l-1 1',
+    'm9 14 1.5.5L11 12l2 .5.5-2 1.5.5',
+  ],
+  'french-fries': [
+    'm5 11 1.5 10h11L19 11Z',
+    'M7 11 6 4l3-1 1 8',
+    'M11 11V2h3v9',
+    'm15 11 2-7 3 1-2 6',
+  ],
+};
 
 export function isKnownIcon(name: string): boolean {
   return ICON_NAMES.includes(name.trim().toLowerCase());

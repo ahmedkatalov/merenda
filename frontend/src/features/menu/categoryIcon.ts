@@ -2,6 +2,10 @@
 export function categoryIcon(name: string, slug: string, fallback = 'utensils'): string {
   const label = `${name} ${slug}`.toLowerCase();
   const matches: [RegExp, string][] = [
+    [/фаст.?фуд|fast.?food|бургер|burger/, 'burger'],
+    [/хот.?дог|hot.?dog/, 'hot-dog'],
+    [/шаурм|шаверм|ролл|wrap|shawarma/, 'sandwich'],
+    [/закуск|snack|фри|fries|картоф|наггет/, 'french-fries'],
     [/завтрак|breakfast|яич|омлет/, 'egg-fried'],
     [/салат|salad|боул|bowl/, 'salad'],
     [/суп|soup/, 'soup'],

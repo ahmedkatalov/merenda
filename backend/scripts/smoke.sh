@@ -72,7 +72,7 @@ expect_json "healthz ok" 'd["ok"] is True'
 
 req GET /api/v1/site
 expect_status "GET /site" 200
-expect_json "theme has 17 color keys" 'len(d["theme"]["colors"]) == 17'
+expect_json "theme exposes the complete color palette" 'all(isinstance(d["theme"]["colors"].get(k), str) and d["theme"]["colors"][k] for k in ("primary", "primaryHover", "primaryActive", "onPrimary", "secondary", "accent", "onAccent", "background", "surface", "surfaceAlt", "border", "text", "textMuted", "heading", "success", "warning", "danger", "disabled"))'
 expect_json "theme preset elegant" 'd["theme"]["preset"] == "elegant"'
 expect_json "sections non-empty & enabled only" 'len(d["sections"]) > 0 and all(s["isEnabled"] for s in d["sections"])'
 expect_json "header first, footer last" 'd["sections"][0]["type"] == "header" and d["sections"][-1]["type"] == "footer"'
@@ -88,6 +88,7 @@ expect_header "X-Request-Id" '^x-request-id: '
 req GET /api/v1/menu
 expect_status "GET /menu" 200
 expect_json "2 menus" 'len(d["menus"]) == 2'
+expect_json "fast-food inside Kitchen, photographed products" 'any(m["slug"] == "kitchen" and any("".join(ch for ch in c["name"].casefold() if ch.isalnum()) in ("фастфуд", "фастфуды") and len(c["products"]) >= 16 and all(p["image"] is not None or p["gif"] is not None for p in c["products"]) for c in m["categories"]) for m in d["menus"])'
 expect_json "products have priceMinor" 'isinstance(d["menus"][0]["categories"][0]["products"][0]["priceMinor"], int)'
 expect_json "no hidden products" 'all(p["availability"] != "hidden" for m in d["menus"] for c in m["categories"] for p in c["products"])'
 expect_json "tags/attributes are arrays" 'all(isinstance(p["tags"], list) and isinstance(p["attributes"], list) for m in d["menus"] for c in m["categories"] for p in c["products"])'
@@ -151,9 +152,10 @@ expect_json "menus list = 2" 'len(d) == 2 and d[0]["scheduleId"] is not None'
 
 req GET "/api/v1/admin/categories?menuId=$FIRST_MENU"
 expect_status "GET /categories?menuId" 200
-expect_json "6 categories in first menu" 'len(d) == 6'
+expect_json "kitchen categories include fast-food" 'len(d) >= 7 and any("".join(ch for ch in c["name"].casefold() if ch.isalnum()) in ("фастфуд", "фастфуды") for c in d)'
 CAT_IDS="$(jget '",".join(c["id"] for c in d)')"
 IFS=',' read -r -a CAT_ARR <<<"$CAT_IDS"
+LAST_CATEGORY="${CAT_ARR[$((${#CAT_ARR[@]} - 1))]}"
 
 req POST /api/v1/admin/products "{\"categoryId\":\"$FIRST_CATEGORY\",\"name\":\"Тестовый латте\",\"priceMinor\":25000,\"tags\":[\"Тест\"],\"attributes\":[{\"label\":\"Объём\",\"value\":\"300 мл\"}]}"
 expect_status "POST /products" 201
@@ -184,7 +186,7 @@ REVERSED="$(python3 -c 'import sys; ids=sys.argv[1].split(","); print(",".join(f
 req PUT /api/v1/admin/categories/reorder "{\"ids\":[$REVERSED]}"
 expect_status "PUT /categories/reorder" 204
 req GET "/api/v1/admin/categories?menuId=$FIRST_MENU"
-expect_json "categories reversed" 'd[0]["id"] == "'"${CAT_ARR[5]}"'" and d[5]["id"] == "'"${CAT_ARR[0]}"'"'
+expect_json "categories reversed" 'd[0]["id"] == "'"$LAST_CATEGORY"'" and d[-1]["id"] == "'"${CAT_ARR[0]}"'"'
 ORIGINAL="$(python3 -c 'import sys; print(",".join(f"\"{i}\"" for i in sys.argv[1].split(",")))' "$CAT_IDS")"
 req PUT /api/v1/admin/categories/reorder "{\"ids\":[$ORIGINAL]}"
 expect_status "restore category order" 204

@@ -1,4 +1,6 @@
 import {
+  createLucideIcon,
+  type IconNode,
   Accessibility,
   Apple,
   Armchair,
@@ -96,12 +98,19 @@ import {
   type LucideIcon,
   type LucideProps,
 } from 'lucide-react';
+import { FOOD_ICON_PATHS } from '@merenda/shared';
+
+const FOOD_ICONS = Object.fromEntries(Object.entries(FOOD_ICON_PATHS).map(([name, paths]) => [
+  name,
+  createLucideIcon(name, paths.map((d, i): IconNode[number] => ['path', { d, key: String(i) }])),
+]));
 
 /**
  * Icons the owner can pick in the admin (see ICON_OPTIONS in @merenda/shared).
  * Statically imported so the bundle only carries this curated set.
  */
 const ICONS: Record<string, LucideIcon> = {
+  ...FOOD_ICONS,
   'utensils': Utensils,
   'utensils-crossed': UtensilsCrossed,
   'chef-hat': ChefHat,
