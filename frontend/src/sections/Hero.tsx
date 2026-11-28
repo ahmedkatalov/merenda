@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from 'motion/react';
-import { ArrowDown, Clock } from 'lucide-react';
+import { Clock } from 'lucide-react';
 import { getSectionSettings, type PageSection } from '@merenda/shared';
 import { Button, ButtonLink } from '@/components/ui/Button';
 import { Container } from '@/components/ui/Container';
@@ -33,7 +33,7 @@ export function Hero({ section, anchorId }: { section: PageSection; anchorId: st
 
   const minH = cover
     ? { compact: 'min-h-[42vh]', normal: 'min-h-[62vh]', tall: 'min-h-[calc(100dvh-var(--header-h))]' }[s.height]
-    : { compact: 'py-10 md:py-14', normal: 'py-14 md:py-20', tall: 'py-20 md:py-28' }[s.height];
+    : { compact: 'py-8 md:py-14', normal: 'py-9 md:py-20', tall: 'py-14 md:py-28' }[s.height];
 
   const primary =
     s.primaryCtaAction === 'none' || !s.primaryCtaLabel ? null : s.primaryCtaAction === 'url' && s.primaryCtaUrl ? (
@@ -43,7 +43,6 @@ export function Hero({ section, anchorId }: { section: PageSection; anchorId: st
     ) : (
       <Button size="lg" onClick={() => scrollToId('menu')} aria-label={t.a11y.scrollToMenu}>
         {s.primaryCtaLabel}
-        <ArrowDown className="size-4" />
       </Button>
     );
   const secondary =
@@ -76,14 +75,14 @@ export function Hero({ section, anchorId }: { section: PageSection; anchorId: st
   ) : null;
 
   const text = (
-    <div className={cn('flex flex-col gap-5 md:gap-6', layout === 'centered' && 'mx-auto max-w-3xl items-center text-center', cover && 'max-w-3xl')}>
+    <div className={cn('flex flex-col gap-4 md:gap-6', layout === 'centered' && 'mx-auto max-w-3xl items-center text-center', cover && 'max-w-3xl')}>
       {site.business.tagline && s.title !== site.business.tagline ? (
         <motion.p {...anim(0)} className={cn('text-[0.75rem] font-semibold tracking-[0.22em] uppercase', cover ? 'text-white/80' : 'text-accent')}>
           {site.business.tagline}
         </motion.p>
       ) : null}
       {s.title ? (
-        <motion.h1 {...anim(0.04)} className={cn('text-[2.25rem] leading-[1.08] sm:text-[2.75rem] md:text-[3.25rem] lg:text-[3.75rem]', cover && 'text-white')}>
+        <motion.h1 {...anim(0.04)} className={cn('text-[2rem] leading-[1.08] sm:text-[2.75rem] md:text-[3.25rem] lg:text-[3.75rem]', cover && 'text-white')}>
           {s.title}
         </motion.h1>
       ) : null}

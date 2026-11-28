@@ -1,4 +1,4 @@
-import { RefreshCw, UtensilsCrossed } from 'lucide-react';
+import { Info, RefreshCw, ShoppingBag, UtensilsCrossed } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { getSectionSettings, type PageSection } from '@merenda/shared';
 import { Button } from '@/components/ui/Button';
@@ -44,10 +44,11 @@ function MenuSkeleton() {
 export function MenuSection({ section, anchorId }: { section: PageSection; anchorId: string }) {
   const s = useMemo(() => getSectionSettings<'menu'>(section), [section]);
   const { menu, menuState, status } = useSiteData();
-  const { venue: ordering } = useOrdering();
+  const { venue: ordering, forMenu } = useOrdering();
   const menus = useMemo(() => visibleMenus(menu?.menus ?? [], s), [menu, s]);
   const [activeMenuId, setActiveMenuId] = useState<string | null>(null);
   const active = menus.find((m) => m.menu.id === activeMenuId) ?? menus[0];
+  const activeOrdering = forMenu(active?.menu.id);
 
   useEffect(() => {
     if (active && active.menu.id !== activeMenuId) setActiveMenuId(active.menu.id);
@@ -95,6 +96,10 @@ export function MenuSection({ section, anchorId }: { section: PageSection; ancho
         {s.showMenuTabs && menus.length > 1 ? (
           <MenuTabs menus={menus.map((m) => m.menu)} activeId={active.menu.id} onChange={(id) => { setActiveMenuId(id); window.setTimeout(() => scrollToElement(document.getElementById(anchorId)), 0); }} status={status} />
         ) : null}
+        <div className="mb-4 mt-3 flex items-center gap-2 text-[0.8125rem] leading-snug text-muted" role="note">
+          {activeOrdering.canOrder ? <ShoppingBag className="size-4 shrink-0 text-primary" aria-hidden /> : <Info className="size-4 shrink-0" aria-hidden />}
+          <span>{activeOrdering.canOrder ? t.menu.tapToAdd : t.menu.tapToView}</span>
+        </div>
         {s.showCategoryNav ? (
           <CategoryNav
             items={categoryItems}
@@ -109,7 +114,7 @@ export function MenuSection({ section, anchorId }: { section: PageSection; ancho
     );
 
   return (
-    <SectionShell section={section} anchorId={anchorId}>
+    <SectionShell section={section} anchorId={anchorId} className="menu-section">
       <Container>
         <div className="flex flex-wrap items-end justify-between gap-4">
           <SectionHeading title={s.title} subtitle={s.subtitle} className="mb-6 md:mb-8" />

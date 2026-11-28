@@ -47,7 +47,14 @@ export const t = {
     unavailable: 'Нет в наличии',
     add: 'Добавить',
     added: 'Добавлено',
+    addToCart: 'Добавить в корзину',
+    details: 'Состав и подробности',
+    tapToAdd: 'Нажмите на блюдо — добавим в корзину',
+    tapToView: 'Нажмите на блюдо, чтобы узнать больше',
+    quantityLimit: 'В корзине уже 99 порций этого блюда.',
+    recommendedShort: 'Советуем',
     inCart: 'В корзине',
+    inCartAction: 'В корзину',
     hit: 'Хит',
     new: 'Новинка',
     recommended: 'Рекомендуем',
@@ -61,6 +68,7 @@ export const t = {
     chooseCategory: 'Выберите, что хочется попробовать',
     swipeProducts: 'Листайте блюда',
     productPosition: (i: number, n: number) => `Блюдо ${i} из ${n}`,
+    productRange: (first: number, last: number, count: number) => `Блюда ${first}–${last} из ${count}`,
     productCount: (n: number) => {
       const last = n % 10;
       const teen = n % 100 >= 11 && n % 100 <= 14;

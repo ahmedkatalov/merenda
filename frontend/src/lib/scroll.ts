@@ -16,7 +16,9 @@ export function stickyOffset(withCategoryNav = false): number {
 export function scrollToElement(el: HTMLElement | null, extraOffset = 0): void {
   if (!el) return;
   const top = el.getBoundingClientRect().top + window.scrollY - stickyOffset(extraOffset > 0) - 8;
-  window.scrollTo({ top: Math.max(0, top), behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+  // Long catalogue jumps should reach the chosen category immediately.
+  const instant = prefersReducedMotion() || Math.abs(top - window.scrollY) > window.innerHeight * 1.5;
+  window.scrollTo({ top: Math.max(0, top), behavior: instant ? 'instant' : 'smooth' });
 }
 
 export function scrollToId(id: string): void {

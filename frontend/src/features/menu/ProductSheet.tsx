@@ -1,5 +1,5 @@
-import { Check, Plus } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { Check, ShoppingBag } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
 import { formatMoney } from '@merenda/shared';
 import { Button } from '@/components/ui/Button';
 import { MediaImage } from '@/components/ui/MediaImage';
@@ -12,7 +12,7 @@ import { useCartQuantity } from '@/features/cart/hooks/useCart';
 import { useCartStore } from '@/features/cart/store';
 import { useOrdering } from '@/features/order/ordering';
 import { useSiteData } from '@/features/site/SiteContext';
-import { cartImage } from './AddButton';
+import { cartImage } from './useProductAction';
 import { ProductBadges, ProductTags } from './ProductBadges';
 import { useProductSheet } from './productSheetStore';
 
@@ -28,10 +28,12 @@ export default function ProductSheet() {
   const inCart = useCartQuantity(product?.id ?? '');
   const [qty, setQty] = useState(1);
   const [added, setAdded] = useState(false);
+  const closeTimer = useRef<number | null>(null);
 
   useEffect(() => {
     setQty(1);
     setAdded(false);
+    return () => { if (closeTimer.current !== null) window.clearTimeout(closeTimer.current); };
   }, [product?.id]);
 
   const ordering = forMenu(menuId);
@@ -40,14 +42,14 @@ export default function ProductSheet() {
   const showAdd = ordering.enabled && !unavailable;
 
   const onAdd = (): void => {
-    if (!product) return;
+    if (!product || added) return;
     if (!ordering.canOrder) {
       push(ordering.reason === 'venue_closed' ? `${t.cart.venueClosed}. ${ordering.message}` : ordering.message, 'warning');
       return;
     }
     add({ productId: product.id, name: product.name, priceMinor: product.priceMinor, imageUrl: cartImage(product) }, qty);
     setAdded(true);
-    window.setTimeout(close, 450);
+    closeTimer.current = window.setTimeout(close, 450);
   };
 
   return (
@@ -61,12 +63,13 @@ export default function ProductSheet() {
       bodyClassName="px-0 pb-0 md:px-0"
       footer={
         showAdd ? (
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2">
             <Stepper value={qty} min={1} onChange={setQty} />
-            <Button size="lg" full onClick={onAdd} aria-disabled={!ordering.canOrder || undefined} className="min-w-0 flex-1">
-              {added ? <Check className="size-5" /> : <Plus className="size-5" />}
-              <span className="truncate">
-                {added ? t.menu.added : t.menu.add} · {product ? formatMoney(product.priceMinor * qty, currency) : ''}
+            <Button size="lg" full onClick={onAdd} disabled={!ordering.canOrder || added} className="min-w-0 flex-1 gap-2 px-3">
+              {added ? <Check className="size-[1.125rem] shrink-0" /> : <ShoppingBag className="size-[1.125rem] shrink-0" />}
+              <span className="flex min-w-0 flex-col items-start gap-1">
+                <span className="text-[0.875rem]">{added ? t.menu.added : t.menu.inCartAction}</span>
+                <span className="text-[0.75rem] font-medium opacity-80">{product ? formatMoney(product.priceMinor * qty, currency) : ''}</span>
               </span>
             </Button>
           </div>
@@ -78,7 +81,7 @@ export default function ProductSheet() {
           <div className="relative">
             <MediaImage
               media={product.gif ?? product.image}
-              aspectClass="aspect-[4/3]"
+              aspectClass="aspect-[3/2]"
               prefer="medium"
               sizes="(min-width: 768px) 640px, 100vw"
               fallbackIcon={fallbackIcon}
@@ -98,7 +101,7 @@ export default function ProductSheet() {
           </div>
           <div className="flex flex-col gap-4 px-5 py-5 md:px-6">
             <div className="flex items-start justify-between gap-4">
-              <h2 className="text-[1.5rem] leading-tight md:text-[1.75rem]">{product.name}</h2>
+              <h2 className="text-[1.375rem] leading-tight md:text-[1.625rem]">{product.name}</h2>
               <Price priceMinor={product.priceMinor} oldPriceMinor={product.oldPriceMinor} currency={currency} size="lg" className="shrink-0" />
             </div>
             {product.description ? <p className="whitespace-pre-line text-muted">{product.description}</p> : null}

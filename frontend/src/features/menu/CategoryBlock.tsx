@@ -24,7 +24,7 @@ export function CategoryBlock({ category, products, menuId, settings, fallbackIc
   const compact = settings.cardStyle === 'compact';
   const cards = settings.cardStyle === 'cards';
   const icon = categoryIcon(category.name, category.slug, fallbackIcon);
-  const mobileSize = cards ? '(min-width: 400px) 320px, 80vw' : `${Math.round(100 / columns.mobile)}vw`;
+  const mobileSize = cards ? '46vw' : `${Math.round(100 / columns.mobile)}vw`;
   const sizes = `(min-width: 1024px) ${Math.round(100 / columns.desktop)}vw, (min-width: 768px) ${Math.round(100 / columns.tablet)}vw, ${mobileSize}`;
   const content = products.map((product, i) => {
     const props = { product, menuId, settings, fallbackIcon: icon, sizes };
@@ -32,28 +32,28 @@ export function CategoryBlock({ category, products, menuId, settings, fallbackIc
     if (compact) return <ProductCompactRow key={product.id} {...props} />;
     return (
       <Reveal key={product.id} as="div" delay={Math.min(i, 6) * 0.04}>
-        <ProductCard {...props} className="h-full" />
+        {products.length === 1 ? <ProductRow {...props} /> : <ProductCard {...props} className="h-full" />}
       </Reveal>
     );
   });
 
   return (
-    <section id={categoryAnchor(category.id)} aria-labelledby={`${categoryAnchor(category.id)}-title`} className="mb-10 md:mb-14" style={{ scrollMarginTop: 'calc(var(--sticky-top) + var(--catnav-h) + 12px)' }}>
-      <header className="mb-4 flex items-center gap-3 md:mb-5">
+    <section id={categoryAnchor(category.id)} aria-labelledby={`${categoryAnchor(category.id)}-title`} className="mb-7 md:mb-10" style={{ scrollMarginTop: 'calc(var(--sticky-top) + var(--catnav-h) + 12px)' }}>
+      <header className="mb-3 flex items-center gap-2.5 md:mb-4">
         {category.image ? (
-          <MediaImage media={category.image} aspectClass="aspect-square" className="size-12 shrink-0 rounded-2xl" sizes="48px" rounded={false} />
+          <MediaImage media={category.image} aspectClass="aspect-square" className="size-10 shrink-0 rounded-xl" sizes="40px" rounded={false} />
         ) : (
-          <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl border border-primary/10 bg-primary-soft text-primary" aria-hidden>
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-primary/10 bg-primary-soft text-primary" aria-hidden>
             <Icon name={icon} className="size-6" strokeWidth={1.5} />
           </span>
         )}
         <div className="min-w-0">
-          <h3 id={`${categoryAnchor(category.id)}-title`} className="text-[1.375rem] leading-tight md:text-[1.625rem]">
+          <h3 id={`${categoryAnchor(category.id)}-title`} className="text-[1.25rem] leading-tight md:text-[1.5rem]">
             {category.name}
           </h3>
           {category.description ? <p className="mt-0.5 text-[0.875rem] text-muted">{category.description}</p> : null}
-          <p className="mt-1 text-[0.8125rem] text-muted">{t.menu.productCount(products.length)}</p>
         </div>
+        <span className="ml-auto shrink-0 rounded-full bg-surface-alt/70 px-2.5 py-1 text-[0.75rem] font-medium text-muted">{t.menu.productCount(products.length)}</span>
       </header>
       {cards ? (
         <ProductRail count={products.length} label={category.name} columns={columns}>{content}</ProductRail>

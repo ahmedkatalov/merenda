@@ -25,20 +25,20 @@ export function Recommended({ section, anchorId }: { section: PageSection; ancho
   const settings = { showImages: true, showDescriptions: true, showTags: false, imageAspect: '4:3' as const };
 
   return (
-    <SectionShell section={section} anchorId={anchorId} className="overflow-hidden">
+    <SectionShell section={section} anchorId={anchorId} className="recommendation-section overflow-hidden">
       <Container>
         <Reveal>
           <SectionHeading title={s.title} subtitle={s.subtitle} className="mb-5 md:mb-7" />
         </Reveal>
       </Container>
       <div className="-mx-0">
-        <ul className="flex snap-x snap-proximity touch-auto overscroll-x-contain gap-4 overflow-x-auto px-4 pb-3 scrollbar-none sm:px-6 lg:mx-auto lg:max-w-site lg:px-8 [scroll-padding-inline:1rem]">
+        <ul className="recommendation-strip flex snap-x snap-proximity touch-auto overscroll-x-contain gap-3 overflow-x-auto px-4 pb-3 scrollbar-none sm:px-6 lg:mx-auto lg:max-w-site lg:px-8 [scroll-padding-inline:1rem]">
           {items.map((p, i) => {
             const menuId = menuIdByProduct.get(p.id) ?? '';
             const fallbackIcon = menus.find((m) => m.id === menuId)?.icon || 'utensils';
             return (
-              <Reveal key={p.id} as="li" delay={Math.min(i, 5) * 0.05} className="w-[16rem] shrink-0 snap-start sm:w-[17.5rem]">
-                <ProductCard product={p} menuId={menuId} settings={settings} fallbackIcon={fallbackIcon} sizes="280px" />
+              <Reveal key={p.id} as="li" delay={Math.min(i, 5) * 0.04} className="shrink-0 snap-start">
+                <ProductCard product={p} menuId={menuId} settings={settings} fallbackIcon={fallbackIcon} sizes="(min-width: 768px) 240px, 46vw" />
               </Reveal>
             );
           })}

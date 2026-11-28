@@ -25,7 +25,7 @@ export function MenuTabs({ menus, activeId, onChange, status }: Props) {
   const activeSchedule = active?.scheduleId ? status.schedules.find((x) => x.scheduleId === active.scheduleId) : undefined;
 
   return (
-    <div className="mb-6 flex flex-col items-start gap-3 md:mb-8">
+    <div className="mb-4 flex flex-col items-start gap-2 md:mb-5">
       <LayoutGroup id="menu-tabs">
         <div role="group" aria-label={t.menu.menus} className="menu-tabs scrollbar-none">
           {menus.map((menu) => {

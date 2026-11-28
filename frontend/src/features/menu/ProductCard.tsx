@@ -1,4 +1,4 @@
-import type { KeyboardEvent } from 'react';
+import { Check } from 'lucide-react';
 import type { MenuSectionSettings, Product } from '@merenda/shared';
 import { MediaImage } from '@/components/ui/MediaImage';
 import { Price } from '@/components/ui/Price';
@@ -6,9 +6,8 @@ import { cn } from '@/lib/cn';
 import { ASPECT_CLASS } from '@/lib/media';
 import { t } from '@/lib/i18n';
 import { useSiteData } from '@/features/site/SiteContext';
-import { AddButton } from './AddButton';
-import { ProductBadges, ProductTags } from './ProductBadges';
-import { useProductSheet } from './productSheetStore';
+import { ProductInfoButton, ProductQuantity, ProductTapFeedback, ProductTapTarget } from './ProductControls';
+import { useProductAction } from './useProductAction';
 
 export interface ProductCardProps {
   product: Product;
@@ -17,71 +16,39 @@ export interface ProductCardProps {
   fallbackIcon: string;
   className?: string;
   sizes?: string;
+  layout?: 'card' | 'row';
 }
 
-export function useOpenProduct(product: Product, menuId: string) {
-  const open = useProductSheet((s) => s.open);
-  const onOpen = (): void => open(product, menuId);
-  const onKey = (e: KeyboardEvent): void => {
-    if (e.target !== e.currentTarget) return;
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault();
-      onOpen();
-    }
-  };
-  return { onOpen, onKey };
-}
-
-/** "cards" style: image on top, name, description, tags, price row with add button. */
-export function ProductCard({ product, menuId, settings, fallbackIcon, className, sizes }: ProductCardProps) {
+/** Compact photograph + name + price. The card itself adds one item. */
+export function ProductCard({ product, menuId, settings, fallbackIcon, className, sizes, layout = 'card' }: ProductCardProps) {
   const { currency } = useSiteData();
-  const { onOpen, onKey } = useOpenProduct(product, menuId);
+  const action = useProductAction(product, menuId);
   const unavailable = product.availability !== 'available';
   const media = product.gif ?? product.image;
-
+  const marker = unavailable ? t.menu.unavailable : !settings.showTags ? null : product.isNew ? t.menu.new : product.isPopular ? t.menu.hit : product.isRecommended ? t.menu.recommendedShort : null;
   return (
     <article
-      role="button"
-      tabIndex={0}
-      onClick={onOpen}
-      onKeyDown={onKey}
-      aria-label={`${product.name}. ${t.menu.openProduct}`}
-      className={cn(
-        'card-surface group relative flex h-full flex-col overflow-hidden text-left outline-none transition-[transform,box-shadow] duration-300 ease-premium',
-        'hover:-translate-y-0.5 hover:shadow-elevated focus-visible:ring-2 focus-visible:ring-accent',
-        unavailable && 'opacity-70',
-        className,
-      )}
+      className={cn('product-card', action.quantity > 0 && 'product-card-selected', !settings.showImages && 'product-card-no-image', unavailable && 'product-card-unavailable', className)}
     >
+      <ProductTapTarget product={product} action={action} />
       {settings.showImages ? (
-        <div className="relative">
-          <MediaImage
-            media={media}
-            aspectClass={cn(ASPECT_CLASS[settings.imageAspect], !media && 'max-md:aspect-[5/2]')}
-            fallbackIcon={fallbackIcon}
-            rounded={false}
-            sizes={sizes}
-            imgClassName={cn('transition-transform duration-500 ease-premium group-hover:scale-[1.03]', unavailable && 'grayscale')}
-          />
-          <ProductBadges product={product} withAvailability className="absolute left-3 top-3" />
+        <div className="product-card-visual">
+          <MediaImage media={media} aspectClass={layout === 'row' ? 'h-full min-h-32 w-full' : media ? ASPECT_CLASS[settings.imageAspect] : 'aspect-[3/2]'} fallbackIcon={fallbackIcon} rounded={false} sizes={sizes} imgClassName="product-card-photo" />
+          {marker ? <span className={cn('product-marker', unavailable && 'product-marker-unavailable')}>{marker}</span> : null}
+          <ProductQuantity product={product} action={action} />
+          <ProductTapFeedback visible={action.justAdded} />
         </div>
       ) : null}
-      <div className="flex flex-1 flex-col gap-2 p-4">
-        {!settings.showImages ? <ProductBadges product={product} withAvailability /> : null}
-        <h3 className="text-[1.0625rem] leading-snug md:text-[1.125rem]">{product.name}</h3>
-        {settings.showDescriptions && product.description ? (
-          <p className="line-clamp-2 text-[0.875rem] leading-relaxed text-muted">{product.description}</p>
-        ) : null}
-        {settings.showTags ? <ProductTags tags={product.tags} /> : null}
-        <div className="mt-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-2 pt-3">
-          <Price priceMinor={product.priceMinor} oldPriceMinor={product.oldPriceMinor} currency={currency} />
-          {unavailable ? (
-            <span className="text-[0.8125rem] font-medium text-muted">{t.menu.unavailable}</span>
-          ) : (
-            <AddButton product={product} menuId={menuId} size="md" />
-          )}
+      <div className="product-card-content">
+        {!settings.showImages && marker ? <span className="product-marker product-marker-inline">{marker}</span> : null}
+        <h3 className="product-name">{product.name}</h3>
+        <div className="product-card-footer">
+          <Price priceMinor={product.priceMinor} oldPriceMinor={product.oldPriceMinor} currency={currency} size="sm" className="product-price" />
+          {action.quantity > 0 ? <Check className="size-4 shrink-0 text-primary" aria-hidden /> : null}
         </div>
       </div>
+      {settings.showDescriptions || product.attributes.length > 0 ? <ProductInfoButton product={product} onClick={action.openDetails} /> : null}
+      {!settings.showImages ? <ProductQuantity product={product} action={action} /> : null}
     </article>
   );
 }
