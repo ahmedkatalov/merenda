@@ -88,8 +88,10 @@ expect_header "X-Request-Id" '^x-request-id: '
 req GET /api/v1/menu
 expect_status "GET /menu" 200
 expect_json "2 menus" 'len(d["menus"]) == 2'
+expect_json "menu categories have cover photos" 'all(c["image"] is not None for m in d["menus"] for c in m["categories"])'
+expect_json "menu products have photos or GIFs" 'all(p["image"] is not None or p["gif"] is not None for m in d["menus"] for c in m["categories"] for p in c["products"])'
 expect_json "fast-food inside Kitchen, photographed products" 'any(m["slug"] == "kitchen" and any("".join(ch for ch in c["name"].casefold() if ch.isalnum()) in ("фастфуд", "фастфуды") and len(c["products"]) >= 16 and all(p["image"] is not None or p["gif"] is not None for p in c["products"]) for c in m["categories"]) for m in d["menus"])'
-expect_json "products have priceMinor" 'isinstance(d["menus"][0]["categories"][0]["products"][0]["priceMinor"], int)'
+expect_json "products have priceMinor" 'any(c["products"] for m in d["menus"] for c in m["categories"]) and all(isinstance(p["priceMinor"], int) for m in d["menus"] for c in m["categories"] for p in c["products"])'
 expect_json "no hidden products" 'all(p["availability"] != "hidden" for m in d["menus"] for c in m["categories"] for p in c["products"])'
 expect_json "tags/attributes are arrays" 'all(isinstance(p["tags"], list) and isinstance(p["attributes"], list) for m in d["menus"] for c in m["categories"] for p in c["products"])'
 FIRST_MENU="$(jget 'd["menus"][0]["id"]')"
@@ -177,7 +179,7 @@ expect_json "availability hidden" 'd["availability"] == "hidden"'
 
 req GET "/api/v1/admin/products?categoryId=$FIRST_CATEGORY&availability=hidden"
 expect_status "GET /products?availability=hidden" 200
-expect_json "list view has menuName/categoryName" 'len(d) == 1 and d[0]["menuName"] != "" and d[0]["categoryName"] != ""'
+expect_json "list view has menuName/categoryName" 'any(p["id"] == "'"$PRODUCT_ID"'" for p in d) and all(p["menuName"] != "" and p["categoryName"] != "" and p["availability"] == "hidden" for p in d)'
 
 req PATCH "/api/v1/admin/products/$PRODUCT_ID/availability" '{"availability":"available"}'
 expect_status "PATCH availability → available" 200

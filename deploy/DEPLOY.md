@@ -74,6 +74,9 @@ nano .env
 
 ## 6. Запуск
 
+Команда ниже предназначена для отдельного сервера со свободными портами 80/443.
+Если их уже использует Caddy Noor, перейдите к разделу [«Общий прокси Noor»](#общий-прокси-noor).
+
 ```bash
 cd /opt/merenda
 docker compose up -d --build
@@ -85,6 +88,44 @@ docker compose up -d --build
 docker compose ps          # все сервисы должны быть healthy/running
 docker compose logs -f caddy   # тут видно получение TLS-сертификатов
 docker compose logs -f api     # "migration applied", "seed admin created", "listening"
+```
+
+### Общий прокси Noor
+
+При ошибке `Bind for 0.0.0.0:80 failed: port is already allocated` сначала
+проверьте, какой контейнер занимает порт:
+
+```bash
+docker ps --format 'table {{.Names}}\t{{.Ports}}'
+```
+
+Для сервера с Caddy Noor (контейнер `noor_caddy`, сеть `noor_default`, конфиг
+`/root/noor/Caddyfile`) запустите:
+
+```bash
+cd /opt/merenda
+bash deploy/setup-behind-proxy.sh
+docker compose ps
+curl --fail --show-error https://merenda-coffee.ru/api/v1/healthz
+```
+
+Скрипт проверит общий прокси, соберёт Merenda по `docker-compose.behind-proxy.yml`,
+удалит лишний контейнер Caddy проекта Merenda и подключит сайт, админку и API к сети
+Noor. База и загруженные фотографии сохраняются в прежних томах.
+Маршруты Merenda добавляются в конфиг общего Caddy с резервной копией и проверкой
+перед перезагрузкой. Имена доменов в этом скрипте рассчитаны на
+`merenda-coffee.ru`, `www.merenda-coffee.ru` и `merenda-admin.ru`.
+
+После успешного запуска в `.env` сохраняется
+`COMPOSE_FILE=docker-compose.behind-proxy.yml`: последующие `docker compose up`,
+`ps`, `logs` и `exec` автоматически используют конфиг с общим прокси.
+Если у общего Caddy другое имя контейнера или путь к файлу, их можно передать
+через `NOOR_CADDY_CONTAINER` и `NOOR_CADDYFILE`.
+
+Для обновления уже настроенной Merenda с общим прокси можно явно указать конфиг:
+
+```bash
+docker compose -f docker-compose.behind-proxy.yml up -d --build --remove-orphans
 ```
 
 ## 7. Проверка
@@ -140,6 +181,7 @@ docker compose exec db psql -U merenda merenda   # консоль БД
 
 ## Если что-то не так
 
+- **Порт 80 уже занят** — проверьте `docker ps --format 'table {{.Names}}\t{{.Ports}}'`. Для Caddy Noor используйте [режим с общим прокси](#общий-прокси-noor).
 - **Caddy не выдал сертификат** — проверьте, что A-записи указывают на этот IP и порты 80/443 открыты (нужны для проверки Let's Encrypt).
 - **Сайт открывается, админка «Not connected» в предпросмотре** — админка собирается с доменом сайта из `MERENDA_SITE_DOMAIN`; после смены домена пересоберите: `docker compose up -d --build admin`.
 - **Мало памяти при сборке** — bootstrap уже добавил 2 ГБ swap; убедитесь, что он активен (`swapon --show`).

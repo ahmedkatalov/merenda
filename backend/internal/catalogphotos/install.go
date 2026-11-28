@@ -17,7 +17,7 @@ var images embed.FS
 
 // Install copies bundled photos into uploads. Existing files, including any
 // owner replacements, are never overwritten. SQL migrations register the
-// media and attaches it only to products that do not already have a photograph.
+// media and attach it only where products or categories have no owner photograph.
 func Install(ctx context.Context, store storage.Storage) (int, error) {
 	entries, err := images.ReadDir("assets")
 	if err != nil {

@@ -4,10 +4,24 @@
 # vhost blocks to noor's Caddyfile (with backup + validation + graceful reload).
 # Run: bash /opt/merenda/deploy/setup-behind-proxy.sh
 set -euo pipefail
-cd /opt/merenda
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
-NOOR_CADDY_CONTAINER="noor_caddy"
-NOOR_CADDYFILE="/root/noor/Caddyfile"
+NOOR_CADDY_CONTAINER="${NOOR_CADDY_CONTAINER:-noor_caddy}"
+NOOR_CADDYFILE="${NOOR_CADDYFILE:-/root/noor/Caddyfile}"
+
+echo "== Проверка общего прокси Noor =="
+if ! docker network inspect noor_default >/dev/null 2>&1; then
+  echo "Не найдена сеть noor_default. Покажите вывод: docker ps --format 'table {{.Names}}\t{{.Ports}}'"
+  exit 1
+fi
+if [ "$(docker inspect --format '{{.State.Running}}' "$NOOR_CADDY_CONTAINER" 2>/dev/null || true)" != true ]; then
+  echo "Не запущен $NOOR_CADDY_CONTAINER. Укажите имя общего Caddy через NOOR_CADDY_CONTAINER."
+  exit 1
+fi
+if [ ! -f "$NOOR_CADDYFILE" ]; then
+  echo "Не найден $NOOR_CADDYFILE. Укажите путь к конфигу общего Caddy через NOOR_CADDYFILE."
+  exit 1
+fi
 
 echo "== 1. .env =="
 [ -f .env ] || cp .env.production.example .env
@@ -23,14 +37,14 @@ echo "Домены: $(grep -E '^MERENDA_(SITE|ADMIN)_DOMAIN=' .env | tr '\n' ' '
 
 echo
 echo "== 2. Сборка и запуск Merenda (без своего Caddy, в сети noor_default) =="
-docker compose -f docker-compose.behind-proxy.yml up -d --build
+docker compose -f docker-compose.behind-proxy.yml up -d --build --remove-orphans
+# Remember the deployment mode: future plain `docker compose up` must not
+# recreate Merenda's standalone Caddy and compete for the shared ports.
+setkv COMPOSE_FILE docker-compose.behind-proxy.yml
+echo "В .env сохранён COMPOSE_FILE=docker-compose.behind-proxy.yml для следующих обновлений."
 
 echo
 echo "== 3. Добавляю домены Merenda в Caddyfile noor =="
-if [ ! -f "$NOOR_CADDYFILE" ]; then
-  echo "Не найден $NOOR_CADDYFILE — пропускаю. Добавьте блоки вручную (см. README)."
-  exit 0
-fi
 if grep -q 'merenda-coffee.ru' "$NOOR_CADDYFILE"; then
   echo "Блоки Merenda уже присутствуют — не дублирую."
 else

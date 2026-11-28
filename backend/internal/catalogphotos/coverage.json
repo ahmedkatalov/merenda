@@ -1,0 +1,1918 @@
+{
+  "sourceMenu": "https://merenda-coffee.ru/api/v1/menu",
+  "snapshotDate": "2026-11-28",
+  "note": "Photographs fill empty image slots only. Unspecified recipes were visually interpreted from dish names with owner approval. No ingredients, prices or catalogue structure are changed. The two sizes of each pizza share one image.",
+  "products": [
+    {
+      "id": "3929cfa5-501e-4933-83e4-c3c6f7b2ba48",
+      "name": "Боул с семгой",
+      "slug": "boul-s-semgoy",
+      "aliases": [
+        "boulssemgoy",
+        "боулссемгой"
+      ],
+      "categoryId": "33333333-0000-4000-8000-000000000004",
+      "categoryAliases": [
+        "bowls",
+        "боулы"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "1eda8826-b05f-58cb-9f20-66ec16a6230a"
+    },
+    {
+      "id": "3970c0d6-d105-49c8-a11d-c60b9123c4c8",
+      "name": "Пицца 4 сезона (большая)",
+      "slug": "pintsa-4-sezona-bol-shaya",
+      "aliases": [
+        "pintsa4sezonabolshaya",
+        "пинца4сезонабольшая",
+        "пицца4сезонабольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "491db908-7698-5f0a-bcf1-239a3971aeb7"
+    },
+    {
+      "id": "452b8abe-3da0-414a-af81-6c986d528cb3",
+      "name": "Пицца 4 сезона (средняя)",
+      "slug": "pintsa-4-sezona-srednyaya",
+      "aliases": [
+        "pintsa4sezonasrednyaya",
+        "пинца4сезонасредняя",
+        "пицца4сезонасредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "491db908-7698-5f0a-bcf1-239a3971aeb7"
+    },
+    {
+      "id": "083ba297-ab86-4e73-b0bc-49c71ef29d5e",
+      "name": "Пицца 4 сыра (большая)",
+      "slug": "pintsa-4-syra-bol-shaya",
+      "aliases": [
+        "pintsa4syrabolshaya",
+        "пинца4сырабольшая",
+        "пицца4сырабольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "4004cbd2-bcfa-5ccd-aaab-df651a5a1ce2"
+    },
+    {
+      "id": "fcd5b0db-13b9-46cc-9f4a-d84e7e2bf619",
+      "name": "Пицца 4 сыра (средняя)",
+      "slug": "pintsa-4-syra-srednyaya",
+      "aliases": [
+        "pintsa4syrasrednyaya",
+        "пинца4сырасредняя",
+        "пицца4сырасредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "4004cbd2-bcfa-5ccd-aaab-df651a5a1ce2"
+    },
+    {
+      "id": "bfc0fb72-003c-4805-b62c-d834decaec55",
+      "name": "Пицца Джульетта (большая)",
+      "slug": "pintsa-dzhul-etta-bol-shaya",
+      "aliases": [
+        "pintsadzhulettabolshaya",
+        "пинцаджульеттабольшая",
+        "пиццаджульеттабольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "e1c38e96-c954-5a45-b862-283bac7e110e"
+    },
+    {
+      "id": "48e1ade5-9842-42e8-bdb6-8639d0025916",
+      "name": "Пицца Джульетта (средняя)",
+      "slug": "pintsa-dzhul-etta-srednyaya",
+      "aliases": [
+        "pintsadzhulettasrednyaya",
+        "пинцаджульеттасредняя",
+        "пиццаджульеттасредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "e1c38e96-c954-5a45-b862-283bac7e110e"
+    },
+    {
+      "id": "a9febeaf-ded2-4ae3-865e-227a4367428a",
+      "name": "Пицца ассорти (большая)",
+      "slug": "pintsa-assorti-bol-shaya",
+      "aliases": [
+        "pintsaassortibolshaya",
+        "пинцаассортибольшая",
+        "пиццаассортибольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "a1b38804-dc8c-5ebc-ba01-4ed93198a9c3"
+    },
+    {
+      "id": "17563f4a-dc6d-48f9-9d35-da43526ec6c3",
+      "name": "Пицца ассорти (средняя)",
+      "slug": "pintsa-assorti-srednyaya",
+      "aliases": [
+        "pintsaassortisrednyaya",
+        "пинцаассортисредняя",
+        "пиццаассортисредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "a1b38804-dc8c-5ebc-ba01-4ed93198a9c3"
+    },
+    {
+      "id": "fcd570b3-a728-4405-8a7d-58c627d2b8d6",
+      "name": "Пицца бургер (большая)",
+      "slug": "pintsa-burger-bol-shaya",
+      "aliases": [
+        "pintsaburgerbolshaya",
+        "пинцабургербольшая",
+        "пиццабургербольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "d6b64ae2-7a53-567c-bcd6-be480e248f02"
+    },
+    {
+      "id": "025cfabd-ef7a-4aa1-8b1f-a5c97f719a76",
+      "name": "Пицца бургер (средняя)",
+      "slug": "pintsa-burger-srednyaya",
+      "aliases": [
+        "pintsaburgersrednyaya",
+        "пинцабургерсредняя",
+        "пиццабургерсредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "d6b64ae2-7a53-567c-bcd6-be480e248f02"
+    },
+    {
+      "id": "9c3b4f42-e149-437a-82f6-22d81725c7f6",
+      "name": "Пицца грибная (большая)",
+      "slug": "pintsa-gribnaya-bol-shaya",
+      "aliases": [
+        "pintsagribnayabolshaya",
+        "пинцагрибнаябольшая",
+        "пиццагрибнаябольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "fe5e047f-0fc8-510e-a13a-1367f593df61"
+    },
+    {
+      "id": "ec2c3fed-9e88-447d-b478-f2504fcbf285",
+      "name": "Пицца грибная (средняя)",
+      "slug": "pintsa-gribnaya-srednyaya",
+      "aliases": [
+        "pintsagribnayasrednyaya",
+        "пинцагрибнаясредняя",
+        "пиццагрибнаясредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "fe5e047f-0fc8-510e-a13a-1367f593df61"
+    },
+    {
+      "id": "899b25c6-80e2-4eab-8dda-e2ce38ff2aff",
+      "name": "Пицца жюльен (большая)",
+      "slug": "pintsa-zhyul-en-bol-shaya",
+      "aliases": [
+        "pintsazhyulenbolshaya",
+        "пинцажюльенбольшая",
+        "пиццажюльенбольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "415588f9-ebd0-5875-b13c-172ffe234650"
+    },
+    {
+      "id": "b828b475-042a-4b64-812c-44508f094594",
+      "name": "Пицца жюльен (средняя)",
+      "slug": "pintsa-zhyul-en-srednyaya",
+      "aliases": [
+        "pintsazhyulensrednyaya",
+        "пинцажюльенсредняя",
+        "пиццажюльенсредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "415588f9-ebd0-5875-b13c-172ffe234650"
+    },
+    {
+      "id": "46150855-e903-4795-b3e7-0149e10a637f",
+      "name": "Пицца куриная (большая)",
+      "slug": "pintsa-kurinaya-bol-shaya",
+      "aliases": [
+        "pintsakurinayabolshaya",
+        "пинцакуринаябольшая",
+        "пиццакуринаябольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "005e4f2c-7e76-5665-b63b-cc937808546c"
+    },
+    {
+      "id": "c2667068-8e79-4e23-9fa4-0d2726ded695",
+      "name": "Пицца куриная (средняя)",
+      "slug": "pintsa-kurinaya-srednyaya",
+      "aliases": [
+        "pintsakurinayasrednyaya",
+        "пинцакуринаясредняя",
+        "пиццакуринаясредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "005e4f2c-7e76-5665-b63b-cc937808546c"
+    },
+    {
+      "id": "87cc9a7a-9005-421f-93a1-eacff19acf56",
+      "name": "Пицца куриная ассорти (большая)",
+      "slug": "pintsa-kurinaya-assorti-bol-shaya",
+      "aliases": [
+        "pintsakurinayaassortibolshaya",
+        "пинцакуринаяассортибольшая",
+        "пиццакуринаяассортибольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "95c6abdb-4fb8-5dd1-b381-a0a2927378f0"
+    },
+    {
+      "id": "0bde42b8-246d-4769-80f1-6503f8eca6a3",
+      "name": "Пицца куриная ассорти (средняя)",
+      "slug": "pintsa-kurinaya-assorti-srednyaya",
+      "aliases": [
+        "pintsakurinayaassortisrednyaya",
+        "пинцакуринаяассортисредняя",
+        "пиццакуринаяассортисредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "95c6abdb-4fb8-5dd1-b381-a0a2927378f0"
+    },
+    {
+      "id": "86941fa0-230f-4cd3-aad0-0a2e77aa749e",
+      "name": "Пицца мясная (большая)",
+      "slug": "pintsa-myasnaya-bol-shaya",
+      "aliases": [
+        "pintsamyasnayabolshaya",
+        "пинцамяснаябольшая",
+        "пиццамяснаябольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "484b8e50-d9cb-5ee5-bcd0-e5040113e318"
+    },
+    {
+      "id": "3f680cbb-d035-4a30-a2cf-8467b9c57fac",
+      "name": "Пинца мясная (средняя)",
+      "slug": "pintsa-myasnaya-srednyaya",
+      "aliases": [
+        "pintsamyasnayasrednyaya",
+        "пинцамяснаясредняя",
+        "пиццамяснаясредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "484b8e50-d9cb-5ee5-bcd0-e5040113e318"
+    },
+    {
+      "id": "b3b2f9e6-0240-4f9c-afde-2a172814164e",
+      "name": "Пицца мясная ассорти (большая)",
+      "slug": "pintsa-myasnaya-assorti-bol-shaya",
+      "aliases": [
+        "pintsamyasnayaassortibolshaya",
+        "пинцамяснаяассортибольшая",
+        "пиццамяснаяассортибольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "0798ae25-7720-54d8-92b0-51b93d7947ba"
+    },
+    {
+      "id": "176559d2-db21-452f-a5e3-15bca3c815cb",
+      "name": "Пинца мясная ассорти (средняя)",
+      "slug": "pintsa-myasnaya-assorti-srednyaya",
+      "aliases": [
+        "pintsamyasnayaassortisrednyaya",
+        "пинцамяснаяассортисредняя",
+        "пиццамяснаяассортисредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "0798ae25-7720-54d8-92b0-51b93d7947ba"
+    },
+    {
+      "id": "07f3f0bb-2eb5-4eef-8d7e-0d8e71fc40f9",
+      "name": "Пицца овсяная (большая)",
+      "slug": "pintsa-ovsyanaya-bol-shaya",
+      "aliases": [
+        "pintsaovsyanayabolshaya",
+        "пинцаовсянаябольшая",
+        "пиццаовсянаябольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "03856451-1a67-50a2-ac39-ae1b199d20f1"
+    },
+    {
+      "id": "9179536e-9550-4915-93e6-32d30400aa91",
+      "name": "Пицца овсяная (средняя)",
+      "slug": "pintsa-ovsyanaya-srednyaya",
+      "aliases": [
+        "pintsaovsyanayasrednyaya",
+        "пинцаовсянаясредняя",
+        "пиццаовсянаясредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "03856451-1a67-50a2-ac39-ae1b199d20f1"
+    },
+    {
+      "id": "85728463-f223-403d-b064-acecf582f833",
+      "name": "Пинца пепперони (большая)",
+      "slug": "pintsa-pepperoni-bol-shaya",
+      "aliases": [
+        "pintsapepperonibolshaya",
+        "пинцапепперонибольшая",
+        "пиццапепперонибольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "ef1c2e79-d295-5952-87d9-65675a14eff0"
+    },
+    {
+      "id": "3a0c931d-2aad-44f5-a570-4db02fef36b5",
+      "name": "Пинца пепперони (средняя)",
+      "slug": "pintsa-pepperoni-srednyaya",
+      "aliases": [
+        "pintsapepperonisrednyaya",
+        "пинцапепперонисредняя",
+        "пиццапепперонисредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "ef1c2e79-d295-5952-87d9-65675a14eff0"
+    },
+    {
+      "id": "e5b155f3-5923-453b-af02-ef94d66bc55b",
+      "name": "Пинца с креветкой (большая)",
+      "slug": "pintsa-s-krevetkoy-bol-shaya",
+      "aliases": [
+        "pintsaskrevetkoybolshaya",
+        "пинцаскреветкойбольшая",
+        "пиццаскреветкойбольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "d22420c0-bd95-5603-9211-8f9aab4a399a"
+    },
+    {
+      "id": "f80340df-c5ec-4b6e-8831-701e0fc514be",
+      "name": "Пицца с креветкой (средняя)",
+      "slug": "pintsa-s-krevetkoy-srednyaya",
+      "aliases": [
+        "pintsaskrevetkoysrednyaya",
+        "пинцаскреветкойсредняя",
+        "пиццаскреветкойсредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "d22420c0-bd95-5603-9211-8f9aab4a399a"
+    },
+    {
+      "id": "1a3df45a-b2ee-4008-b530-69498f9cf56c",
+      "name": "Пицца сборная (большая)",
+      "slug": "pintsa-sbornaya-bol-shaya",
+      "aliases": [
+        "pintsasbornayabolshaya",
+        "пинцасборнаябольшая",
+        "пиццасборнаябольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "ec781f5d-5043-509b-bacb-96a29cd1c190"
+    },
+    {
+      "id": "026fe1a2-2aa9-4f55-ab83-fbebf0a2e4a5",
+      "name": "Пицца сборная (средняя)",
+      "slug": "pintsa-sbornaya-srednyaya",
+      "aliases": [
+        "pintsasbornayasrednyaya",
+        "пинцасборнаясредняя",
+        "пиццасборнаясредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "ec781f5d-5043-509b-bacb-96a29cd1c190"
+    },
+    {
+      "id": "352ae461-8bfd-4495-8a52-ec51bfbae534",
+      "name": "Пицца фри (большая)",
+      "slug": "pintsa-fri-bol-shaya",
+      "aliases": [
+        "pintsafribolshaya",
+        "пинцафрибольшая",
+        "пиццафрибольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "9ff74bfa-605c-598c-84ca-720d41299690"
+    },
+    {
+      "id": "b8a6d3d4-421e-4015-b5fa-ee290df177c6",
+      "name": "Пицца фри (средняя)",
+      "slug": "pintsa-fri-srednyaya",
+      "aliases": [
+        "pintsafrisrednyaya",
+        "пинцафрисредняя",
+        "пиццафрисредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "9ff74bfa-605c-598c-84ca-720d41299690"
+    },
+    {
+      "id": "b50fe88e-88b1-49b2-95bf-6bc7ac4df84b",
+      "name": "Пицца цезарь (большая)",
+      "slug": "pintsa-tsezar-bol-shaya",
+      "aliases": [
+        "pintsatsezarbolshaya",
+        "пинцацезарьбольшая",
+        "пиццацезарьбольшая"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "2a633d73-6b73-54d9-80cf-ee7c22116e3c"
+    },
+    {
+      "id": "36a47343-614c-4f97-bfd4-5aebaabeb266",
+      "name": "Пинца цезарь (средняя)",
+      "slug": "pintsa-tsezar-srednyaya",
+      "aliases": [
+        "pintsatsezarsrednyaya",
+        "пинцацезарьсредняя",
+        "пиццацезарьсредняя"
+      ],
+      "categoryId": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "categoryAliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "2a633d73-6b73-54d9-80cf-ee7c22116e3c"
+    },
+    {
+      "id": "a667fbc0-12a5-4752-87cb-b7001f1efa36",
+      "name": "Осетинский пирог мясной",
+      "slug": "osetinskiy-pirog-myasnoy",
+      "aliases": [
+        "osetinskiypirogmyasnoy",
+        "осетинскийпирогмясной"
+      ],
+      "categoryId": "24759eb3-fd4a-454c-b9bc-b6d9d7645f1b",
+      "categoryAliases": [
+        "pirogi",
+        "пироги"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "80e99a2a-245b-5a2f-ad07-9e7c2950edec"
+    },
+    {
+      "id": "60436a62-c5aa-4174-b4be-2609d9d68e28",
+      "name": "Осетинский пирог с сыром",
+      "slug": "osetinskiy-pirog-s-syrom",
+      "aliases": [
+        "osetinskiypirogssyrom",
+        "осетинскийпирогссыром"
+      ],
+      "categoryId": "24759eb3-fd4a-454c-b9bc-b6d9d7645f1b",
+      "categoryAliases": [
+        "pirogi",
+        "пироги"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "4de7b1af-43f3-5a2d-9b6e-5441b1582ff2"
+    },
+    {
+      "id": "9f23071a-a615-4227-99fe-5ad7e56dc82e",
+      "name": "Хачапури",
+      "slug": "khachapuri",
+      "aliases": [
+        "khachapuri",
+        "хачапури"
+      ],
+      "categoryId": "24759eb3-fd4a-454c-b9bc-b6d9d7645f1b",
+      "categoryAliases": [
+        "pirogi",
+        "пироги"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "d721c87c-f815-5bdd-826a-5026db8d814f"
+    },
+    {
+      "id": "b5638997-7aa8-4ccd-92a0-a37fd3c74bec",
+      "name": "Американо",
+      "slug": "amerikano",
+      "aliases": [
+        "amerikano",
+        "американо"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "24723d5d-20dc-521f-855b-0d6155c9ace0"
+    },
+    {
+      "id": "38f77dea-66ae-432c-a9b7-45f3cdd109ba",
+      "name": "Бешеный лосось",
+      "slug": "beshenyy-losos",
+      "aliases": [
+        "beshenyylosos",
+        "бешеныйлосось"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "91096d26-aac9-5ee0-9f94-acb4e3f16ac2"
+    },
+    {
+      "id": "12597d88-abef-46ec-8b97-6515e03f06b1",
+      "name": "Горячий шик",
+      "slug": "goryachiy-shik",
+      "aliases": [
+        "goryachiyshik",
+        "горячийшик"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "c1424a8b-a727-5000-b06a-6f5b80e38a07"
+    },
+    {
+      "id": "7f7b8f76-7a74-4098-96a2-5670895757b7",
+      "name": "Запечённый ролл",
+      "slug": "zapechyonnyy-roll",
+      "aliases": [
+        "zapechyonnyyroll",
+        "запечённыйролл"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "bae64bb6-feab-5cf9-b583-be890619c9b4"
+    },
+    {
+      "id": "efbf5987-6d90-4a6d-9fb7-8a2f11e6ff84",
+      "name": "Калифорния с крабом",
+      "slug": "kaliforniya-s-krabom",
+      "aliases": [
+        "kaliforniyaskrabom",
+        "калифорнияскрабом"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "1c5190d0-3cde-5d8c-a30c-7eebe4015a97"
+    },
+    {
+      "id": "1cb4fc1c-f735-4357-a932-02cc980fc978",
+      "name": "Калифорния с креветкой",
+      "slug": "kaliforniya-s-krevetkoy",
+      "aliases": [
+        "kaliforniyaskrevetkoy",
+        "калифорнияскреветкой"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "f10b9e5b-a0d4-5451-bf41-f8f8cf3126e1"
+    },
+    {
+      "id": "b81aa66b-3fd9-4c45-a5cd-0c8c2f01271f",
+      "name": "Калифорния с лососем",
+      "slug": "kaliforniya-s-lososem",
+      "aliases": [
+        "kaliforniyaslososem",
+        "калифорнияслососем"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "c9b96143-a7dc-5d33-9630-49ea6bea8314"
+    },
+    {
+      "id": "2c533110-a75a-460f-8f56-d107485d5576",
+      "name": "Красный дракон",
+      "slug": "krasnyy-drakon",
+      "aliases": [
+        "krasnyydrakon",
+        "красныйдракон"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "cbe07c0c-a25a-5adb-a4ea-c17246e8c40e"
+    },
+    {
+      "id": "da940db0-b988-4b7e-b944-cd5e6bcd6a8b",
+      "name": "Ойси",
+      "slug": "oysi",
+      "aliases": [
+        "oysi",
+        "ойси"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "c3a6ca59-03d3-5bc7-bd38-46e82871030b"
+    },
+    {
+      "id": "5618934d-693f-4c3e-b40e-2fc8dd07c490",
+      "name": "Сакура",
+      "slug": "sakura",
+      "aliases": [
+        "sakura",
+        "сакура"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "f5c0d62b-b366-5fbe-9cbd-7b6c45665051"
+    },
+    {
+      "id": "32882172-6da7-42ed-a2c7-b99ed017d32e",
+      "name": "Сэндвич ролл",
+      "slug": "sendvich-roll",
+      "aliases": [
+        "sendvichroll",
+        "сэндвичролл"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "386bd159-0e05-524a-b822-fa0cb1d015dc"
+    },
+    {
+      "id": "14a59274-36e7-4bf7-a90b-9b88417f8601",
+      "name": "Сяки маки",
+      "slug": "syaki-maki",
+      "aliases": [
+        "syakimaki",
+        "сякимаки"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "09794b84-aac9-5735-8a1a-e69dc1e5071f"
+    },
+    {
+      "id": "3ba72221-4c4f-4661-ae80-62bad014d14f",
+      "name": "Тайфун",
+      "slug": "tayfun",
+      "aliases": [
+        "tayfun",
+        "тайфун"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "11c03ce0-cc6b-5da2-86c5-bb5f97f48cd1"
+    },
+    {
+      "id": "ad49f8e4-05b5-42a6-be0a-a006ed69e85c",
+      "name": "Филадельфия",
+      "slug": "filadel-fiya",
+      "aliases": [
+        "filadelfiya",
+        "филадельфия"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "6e19c262-6048-5d45-977a-731e694ea0ca"
+    },
+    {
+      "id": "dcd73e81-8515-48e6-ab43-6d55a2aec492",
+      "name": "Цезарь ролл",
+      "slug": "tsezar-roll",
+      "aliases": [
+        "tsezarroll",
+        "цезарьролл"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "0a0c61af-929e-5e30-ac5e-0e267a94c128"
+    },
+    {
+      "id": "652bacbb-e490-4674-a836-ed03bb38fd6a",
+      "name": "Цунами",
+      "slug": "tsunami",
+      "aliases": [
+        "tsunami",
+        "цунами"
+      ],
+      "categoryId": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "categoryAliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "03688fe0-c22d-5677-be09-3af3c4e0bd35"
+    },
+    {
+      "id": "cd1d67ad-4ea0-44cc-abfa-7e18a282c97f",
+      "name": "Картошка по-деревенски",
+      "slug": "kartoshka-po-derevenski",
+      "aliases": [
+        "kartoshkapoderevenski",
+        "картошкаподеревенски"
+      ],
+      "categoryId": "4a40a781-c9e4-462c-aae9-8c03cfe01bc7",
+      "categoryAliases": [
+        "garniry",
+        "гарниры"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "60e8ce2e-cf10-548a-8de0-470af2c9c6ba"
+    },
+    {
+      "id": "b92cca1c-8817-4d45-869b-2cb58f357aed",
+      "name": "Комбо микс",
+      "slug": "kombo-miks",
+      "aliases": [
+        "kombomiks",
+        "комбомикс"
+      ],
+      "categoryId": "4a40a781-c9e4-462c-aae9-8c03cfe01bc7",
+      "categoryAliases": [
+        "garniry",
+        "гарниры"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "89d0a518-012d-58c6-8835-627632a5ba18"
+    },
+    {
+      "id": "e4116f63-6792-4c49-b159-a7686221d3c0",
+      "name": "Лепёшка",
+      "slug": "lepyoshka",
+      "aliases": [
+        "lepyoshka",
+        "лепёшка"
+      ],
+      "categoryId": "4a40a781-c9e4-462c-aae9-8c03cfe01bc7",
+      "categoryAliases": [
+        "garniry",
+        "гарниры"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "af63e88f-1b86-5070-868b-f940c2bf92b7"
+    },
+    {
+      "id": "20d43ef0-1c68-4169-b99e-06acdb2c1d76",
+      "name": "Соусы",
+      "slug": "sousy",
+      "aliases": [
+        "sousy",
+        "соусы"
+      ],
+      "categoryId": "4a40a781-c9e4-462c-aae9-8c03cfe01bc7",
+      "categoryAliases": [
+        "garniry",
+        "гарниры"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "19394200-23a3-5aff-88f6-50af89fb3e54"
+    },
+    {
+      "id": "7c33a17f-dff4-469b-9b97-edb3a351bc37",
+      "name": "Стрипсы",
+      "slug": "stripsy",
+      "aliases": [
+        "stripsy",
+        "стрипсы"
+      ],
+      "categoryId": "4a40a781-c9e4-462c-aae9-8c03cfe01bc7",
+      "categoryAliases": [
+        "garniry",
+        "гарниры"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "062dd7ff-d2cc-5bc3-9375-861939424420"
+    },
+    {
+      "id": "55ff4e1c-90aa-47e7-b928-e5c086300231",
+      "name": "Филе с картошкой",
+      "slug": "file-s-kartoshkoy",
+      "aliases": [
+        "fileskartoshkoy",
+        "филескартошкой"
+      ],
+      "categoryId": "4a40a781-c9e4-462c-aae9-8c03cfe01bc7",
+      "categoryAliases": [
+        "garniry",
+        "гарниры"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "648349ca-9557-5580-b85a-8db91f5640c5"
+    },
+    {
+      "id": "abf765d8-f75d-4689-8e57-870418601eb0",
+      "name": "Фри (большой)",
+      "slug": "fri-bol-shoy",
+      "aliases": [
+        "fribolshoy",
+        "фрибольшой"
+      ],
+      "categoryId": "4a40a781-c9e4-462c-aae9-8c03cfe01bc7",
+      "categoryAliases": [
+        "garniry",
+        "гарниры"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "ecdc2dff-79a2-5953-9d21-2187bf15dd2a"
+    },
+    {
+      "id": "42131052-1b7c-4587-b60a-a5371d473eba",
+      "name": "Фри (малый)",
+      "slug": "fri-malyy",
+      "aliases": [
+        "frimalyy",
+        "фрималый"
+      ],
+      "categoryId": "4a40a781-c9e4-462c-aae9-8c03cfe01bc7",
+      "categoryAliases": [
+        "garniry",
+        "гарниры"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "ecdc2dff-79a2-5953-9d21-2187bf15dd2a"
+    },
+    {
+      "id": "1d8784f1-d155-44fe-b52c-f752d518b616",
+      "name": "Блэк бургер",
+      "slug": "blek-burger",
+      "aliases": [
+        "blekburger",
+        "блэкбургер"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "a24956ca-4647-579b-93e2-ca3142cebb2c"
+    },
+    {
+      "id": "9af48120-f077-4626-912d-c146c8e0cb8f",
+      "name": "Гиро на тарелке",
+      "slug": "giro-na-tarelke",
+      "aliases": [
+        "gironatarelke",
+        "гиронатарелке"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "769eb6a3-b897-5dc0-a1ac-33753dbe5a12"
+    },
+    {
+      "id": "122b2748-50d8-42c4-a4e4-385e99623169",
+      "name": "Донар",
+      "slug": "donar",
+      "aliases": [
+        "donar",
+        "донар"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "c269e28a-2427-5413-b1ef-0726b1611b76"
+    },
+    {
+      "id": "c29e925d-4b99-40c5-8304-5b3aa53975a2",
+      "name": "Кинкер",
+      "slug": "kinker",
+      "aliases": [
+        "kinker",
+        "кинкер"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "024696f9-7bb0-5124-92e0-a69a064404d3"
+    },
+    {
+      "id": "acf582a5-9d39-4b78-b91e-a726a151f1c9",
+      "name": "Кристи бургер",
+      "slug": "kristi-burger",
+      "aliases": [
+        "kristiburger",
+        "кристибургер"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "bd17c0b4-475e-576e-833a-58eb5cb3fc26"
+    },
+    {
+      "id": "8d2ab31a-389b-4c66-a683-bb40ed97ed54",
+      "name": "Макс бургер XL",
+      "slug": "maks-burger-xl",
+      "aliases": [
+        "maksburgerxl",
+        "максбургерxl"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "58c758c4-3584-5a9b-a10e-4d1f6579a763"
+    },
+    {
+      "id": "4e5019f5-7442-48bd-a760-55f86f83e021",
+      "name": "Макси бургер",
+      "slug": "maksi-burger",
+      "aliases": [
+        "maksiburger",
+        "максибургер"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "1cf06e8c-eaf6-5aca-ae94-a72008685f5d"
+    },
+    {
+      "id": "4cdbe7f6-b654-4249-803c-a732edd5c658",
+      "name": "Сэндвич",
+      "slug": "sendvich",
+      "aliases": [
+        "sendvich",
+        "сэндвич"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "d10fff50-35ad-5072-8b42-a33e476de969"
+    },
+    {
+      "id": "7103e2f3-b4ba-445b-9548-07981c7442ef",
+      "name": "Сэндвич клаб",
+      "slug": "sendvich-klab",
+      "aliases": [
+        "sendvichklab",
+        "сэндвичклаб"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "32b36e08-a8ff-5e08-83d1-ee640a022cef"
+    },
+    {
+      "id": "c192dc42-9595-4758-a32d-756a43c0d349",
+      "name": "Турецкая шаурма",
+      "slug": "turetskaya-shaurma",
+      "aliases": [
+        "turetskayashaurma",
+        "турецкаяшаурма"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "65502d73-6b1b-512b-91e0-9d3c9ee809f2"
+    },
+    {
+      "id": "dc89af22-8c91-4618-8781-561fa65c7fe7",
+      "name": "Чикен ролл",
+      "slug": "chiken-roll",
+      "aliases": [
+        "chikenroll",
+        "чикенролл"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "87a611f9-f48a-534c-a849-685de1be07f6"
+    },
+    {
+      "id": "76864ff5-4be9-4669-b440-ecdce6d32720",
+      "name": "Шаурма",
+      "slug": "shaurma",
+      "aliases": [
+        "shaurma",
+        "шаурма"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "5b7a3310-9a49-5bf2-a60b-ba385081e5ee"
+    },
+    {
+      "id": "18ff2df5-28b6-4101-97d1-8950f4905c0e",
+      "name": "Шаурма в кляре",
+      "slug": "shaurma-v-klyare",
+      "aliases": [
+        "shaurmavklyare",
+        "шаурмавкляре"
+      ],
+      "categoryId": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "categoryAliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "95d537ff-2901-58d1-b0cc-89e8aafbfcd5"
+    },
+    {
+      "id": "a479e0bc-6fa3-4944-9c47-4733c6c0b110",
+      "name": "Сискал (штучно)",
+      "slug": "siskal-shtuchno",
+      "aliases": [
+        "siskalshtuchno",
+        "сискалштучно"
+      ],
+      "categoryId": "1d59175b-e416-4b1d-8d09-2c95bd857778",
+      "categoryAliases": [
+        "vypechka",
+        "выпечка"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "62637ad2-31cf-5800-8cf2-3bccb331856d"
+    }
+  ],
+  "categories": [
+    {
+      "id": "33333333-0000-4000-8000-000000000001",
+      "name": "Завтраки — целый день",
+      "slug": "breakfast",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "breakfast",
+        "завтракицелыйдень"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "29e2ba89-3b22-5f25-b661-1a9062466f67"
+    },
+    {
+      "id": "33333333-0000-4000-8000-000000000002",
+      "name": "Салаты",
+      "slug": "salads",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "salads",
+        "салаты"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "c911058b-7777-5bd2-84aa-e34c51f55ac1"
+    },
+    {
+      "id": "33333333-0000-4000-8000-000000000003",
+      "name": "Супы",
+      "slug": "soups",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "soups",
+        "супы"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "7ba3b3ee-71b6-5e44-ad5d-0790d13f6f84"
+    },
+    {
+      "id": "33333333-0000-4000-8000-000000000004",
+      "name": "Боулы",
+      "slug": "bowls",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "bowls",
+        "боулы"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "1eda8826-b05f-58cb-9f20-66ec16a6230a"
+    },
+    {
+      "id": "33333333-0000-4000-8000-000000000005",
+      "name": "Паста",
+      "slug": "pasta",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "pasta",
+        "паста"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "d4463f0b-f52e-54f9-b475-c42e99fe8c51"
+    },
+    {
+      "id": "d795f286-8cc2-40f1-9de8-511678f192e8",
+      "name": "Пицца",
+      "slug": "pintsa",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "pintsa",
+        "пинца",
+        "пицца"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "ef1c2e79-d295-5952-87d9-65675a14eff0"
+    },
+    {
+      "id": "24759eb3-fd4a-454c-b9bc-b6d9d7645f1b",
+      "name": "Пироги",
+      "slug": "pirogi",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "pirogi",
+        "пироги"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "80e99a2a-245b-5a2f-ad07-9e7c2950edec"
+    },
+    {
+      "id": "33333333-0000-4000-8000-000000000006",
+      "name": "Горячие блюда",
+      "slug": "hot",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "hot",
+        "горячиеблюда"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "b0d56c97-4505-5ac1-93af-f0f3540ae2d7"
+    },
+    {
+      "id": "f334e9e6-2e3b-4d64-ae5c-50abe69e0c0e",
+      "name": "Суши",
+      "slug": "sushi",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "sushi",
+        "суши"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "6e19c262-6048-5d45-977a-731e694ea0ca"
+    },
+    {
+      "id": "4a40a781-c9e4-462c-aae9-8c03cfe01bc7",
+      "name": "Гарниры",
+      "slug": "garniry",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "garniry",
+        "гарниры"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "89d0a518-012d-58c6-8835-627632a5ba18"
+    },
+    {
+      "id": "ea920766-f2ad-4ac9-9412-09435f2dc857",
+      "name": "Фаст фуд",
+      "slug": "fast-fud",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "fastfood",
+        "fastfud",
+        "фастфуд",
+        "фастфуды"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "9462daa3-b5cd-52f4-95f1-582aa5d0dcb8"
+    },
+    {
+      "id": "1d59175b-e416-4b1d-8d09-2c95bd857778",
+      "name": "Выпечка",
+      "slug": "vypechka",
+      "menuId": "22222222-0000-4000-8000-000000000001",
+      "menu": "kitchen",
+      "aliases": [
+        "vypechka",
+        "выпечка"
+      ],
+      "menuAliases": [
+        "kitchen",
+        "кухня"
+      ],
+      "mediaId": "62637ad2-31cf-5800-8cf2-3bccb331856d"
+    },
+    {
+      "id": "33333333-0000-4000-8000-000000000011",
+      "name": "Кофе",
+      "slug": "coffee",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "coffee",
+        "кофе"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "7add4b8f-e072-5a73-8816-64727b0233cd"
+    },
+    {
+      "id": "a2185a73-c449-45dd-8762-2d142861a763",
+      "name": "Раф",
+      "slug": "raf",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "raf",
+        "раф"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "b6db3073-97a6-58e7-9851-1da4096fe1d2"
+    },
+    {
+      "id": "7aab34c0-7dd6-40c1-a869-ef1645dca3d0",
+      "name": "Коктейли",
+      "slug": "kokteyli",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "kokteyli",
+        "коктейли"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "0da5cd25-0197-559f-9252-b185a6071217"
+    },
+    {
+      "id": "93e5ef30-4959-404f-b245-b71c85ff040a",
+      "name": "Фреши",
+      "slug": "freshi",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "freshi",
+        "фреши"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "36123bc6-f69a-5756-a0a9-aed33f4c53e9"
+    },
+    {
+      "id": "126843d5-b3ef-45cf-8c89-2cbad5cb0420",
+      "name": "Лимонады",
+      "slug": "limonady",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "limonady",
+        "лимонады"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "47d50704-92b1-5acf-aa8b-2b324a8b9204"
+    },
+    {
+      "id": "6fa4a248-220e-48e7-bf5b-4afd9b7e38e6",
+      "name": "Мохито",
+      "slug": "mokhito",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "mokhito",
+        "мохито"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "90899554-099e-5ed6-a247-0c1ebe9da71e"
+    },
+    {
+      "id": "a4b2c790-90ec-4620-855d-36b4b9d751c4",
+      "name": "Тонизирующие напитки",
+      "slug": "toniziruyushchie-napitki",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "toniziruyushchienapitki",
+        "тонизирующиенапитки"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "21b5cdf8-3517-5ead-bbda-28510c9d8b89"
+    },
+    {
+      "id": "ace6c16d-9883-4a31-98c3-008b18492a53",
+      "name": "Газированные напитки",
+      "slug": "gazirovannye-napitki",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "gazirovannyenapitki",
+        "газированныенапитки"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "d25f8669-76b2-5485-af6a-4af0ab26eb72"
+    },
+    {
+      "id": "33333333-0000-4000-8000-000000000012",
+      "name": "Чай",
+      "slug": "tea",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "tea",
+        "чай"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "ff40b652-02ab-57f3-9216-4dab21228e09"
+    },
+    {
+      "id": "33333333-0000-4000-8000-000000000013",
+      "name": "Холодные напитки",
+      "slug": "cold",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "cold",
+        "холодныенапитки"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "168b3269-7391-5bfb-8175-91ca42f05397"
+    },
+    {
+      "id": "33333333-0000-4000-8000-000000000014",
+      "name": "Десерты",
+      "slug": "desserts",
+      "menuId": "22222222-0000-4000-8000-000000000002",
+      "menu": "bar",
+      "aliases": [
+        "desserts",
+        "десерты"
+      ],
+      "menuAliases": [
+        "bar",
+        "бар"
+      ],
+      "mediaId": "4b866871-671a-55d4-8622-4dffdb077e28"
+    }
+  ]
+}

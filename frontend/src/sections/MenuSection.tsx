@@ -61,6 +61,7 @@ export function MenuSection({ section, anchorId }: { section: PageSection; ancho
     anchor: categoryAnchor(c.category.id),
     name: c.category.name,
     icon: categoryIcon(c.category.name, c.category.slug, active.menu.icon || 'utensils'),
+    image: c.category.image,
     count: c.products.length,
   })) : [], [active]);
 

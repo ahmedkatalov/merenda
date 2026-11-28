@@ -1,6 +1,8 @@
 import { Check, LayoutGrid } from 'lucide-react';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import type { Media } from '@merenda/shared';
 import { Icon } from '@/components/ui/Icon';
+import { MediaImage } from '@/components/ui/MediaImage';
 import { Sheet } from '@/components/ui/Sheet';
 import { cn } from '@/lib/cn';
 import { t } from '@/lib/i18n';
@@ -10,6 +12,7 @@ export interface CategoryNavItem {
   anchor: string;
   name: string;
   icon: string;
+  image: Media | null;
   count: number;
 }
 
@@ -70,9 +73,13 @@ export function CategoryNav({ items, activeAnchor, onSelect }: Props) {
                   onClick={() => onSelect(item.anchor)}
                   className={cn('category-chip', isActive && 'category-chip-active')}
                 >
-                  <span className="category-chip-icon" aria-hidden>
-                    <Icon name={item.icon} className="size-5" strokeWidth={1.75} />
-                  </span>
+                  {item.image ? (
+                    <MediaImage media={item.image} alt="" aspectClass="aspect-square" className="category-chip-icon" sizes="36px" rounded={false} />
+                  ) : (
+                    <span className="category-chip-icon" aria-hidden>
+                      <Icon name={item.icon} className="size-5" strokeWidth={1.75} />
+                    </span>
+                  )}
                   <span className="max-w-40 whitespace-normal text-left leading-tight">{item.name}</span>
                 </button>
               );
@@ -108,10 +115,20 @@ export function CategoryNav({ items, activeAnchor, onSelect }: Props) {
                   window.requestAnimationFrame(() => onSelect(item.anchor));
                 }}
               >
-                <span className="mb-3 flex w-full items-center justify-between">
-                  <span className="category-picker-icon"><Icon name={item.icon} className="size-6" strokeWidth={1.5} aria-hidden /></span>
-                  {isActive ? <Check className="size-4 text-primary" aria-hidden /> : null}
-                </span>
+                {item.image ? (
+                  <div className="relative mb-3 w-full">
+                    <MediaImage media={item.image} alt="" aspectClass="aspect-[8/5]" className="rounded-xl" sizes="(min-width: 640px) 240px, 40vw" rounded={false} />
+                    <span className="absolute bottom-1.5 left-1.5 flex size-7 items-center justify-center rounded-lg bg-surface-solid/90 text-primary" aria-hidden>
+                      <Icon name={item.icon} className="size-4" strokeWidth={1.75} />
+                    </span>
+                    {isActive ? <span className="absolute right-1.5 top-1.5 flex size-6 items-center justify-center rounded-full bg-primary text-on-primary"><Check className="size-4" aria-hidden /></span> : null}
+                  </div>
+                ) : (
+                  <span className="mb-3 flex w-full items-center justify-between">
+                    <span className="category-picker-icon"><Icon name={item.icon} className="size-6" strokeWidth={1.5} aria-hidden /></span>
+                    {isActive ? <Check className="size-4 text-primary" aria-hidden /> : null}
+                  </span>
+                )}
                 <span className="font-semibold leading-snug">{item.name}</span>
                 <span className="mt-1 text-[0.8125rem] text-muted">{t.menu.productCount(item.count)}</span>
               </button>
