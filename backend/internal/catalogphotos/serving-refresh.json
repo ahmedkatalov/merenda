@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-02",
+  "generator": "OpenAI built-in ImageGen",
+  "content": "Generated menu illustrations based on owner-provided serving references. Shrimp and salmon bowls are coordinated variants of the chicken-bowl reference; they are not direct photographs of those servings.",
+  "style": "Existing beige limestone menu environment; serving and vessels based on owner references.",
+  "references": [
+    {
+      "role": "English breakfast serving",
+      "file": "Снимок экрана — 2026-12-02 в 15.07.34.png"
+    },
+    {
+      "role": "Chicken bowl serving; presentation reference for all three bowls",
+      "file": "Снимок экрана — 2026-12-02 в 15.08.06.png"
+    },
+    {
+      "role": "French-fries pizza serving",
+      "file": "Снимок экрана — 2026-12-02 в 15.08.32.png"
+    }
+  ],
+  "products": [
+    {
+      "id": "2856aa7f-a4cb-4295-b9c7-0300ad0e63a7",
+      "name": "Английский завтрак",
+      "mediaId": "dae8612f-5d59-5634-a8a8-3d901624d237",
+      "previousPath": "catalog-v1/breakfast-english-breakfast.webp",
+      "path": "catalog-v1/breakfast-english-breakfast-serving-v2.webp",
+      "thumbPath": "catalog-v1/breakfast-english-breakfast-serving-v2-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 269406,
+      "sha256": "b9382fe9a883bdc8190a34d5c69213efd73dc0b5d3cbf7ddbbee703cac7ec976",
+      "sourceSha256": "bec91b3e6dfb674b0d55c5c5238eaf1f68e4ca829ef0d798b9b10557a606a669",
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 defines the EXISTING MENU ENVIRONMENT ONLY: preserve its pale warm-beige limestone tabletop, gentle warm-neutral colour grading, natural window daylight from upper left and soft shadows. Reference image 2 is the OWNER'S ACTUAL SERVING REFERENCE: ignore all screenshot/WhatsApp interface, dark margins, napkin, cutlery and background; use only the real food, proportions, serving vessel and arrangement. Make a clean believable commercial photograph of the owner's serving in the established beige stone environment. Single plate or shallow bowl only, centered, elevated three-quarter camera around 55 degrees. Show the entire vessel with breathing room, all food fits in the central square for a safe mobile crop. Natural handmade irregularities, detailed edible textures, realistic serving size, restrained highlights, no glossy CGI, no oversaturation. No text, logo, watermark, UI, hands, cutlery, napkin, extra props or scattered decorative ingredients. Subject: the English breakfast in reference 2, recreated faithfully. Use a shallow warm-white ceramic dinner plate with fine brown speckles and a thin ochre-gold rim as in the actual serving. Two sunny-side-up fried eggs with adjoining whites, yellow yolks and delicate browned edges across the front; two long deeply browned scored beef sausages along the left; a small pile of fresh cucumber half-moons and tomato pieces at the back; two overlapping triangular grill-marked toast halves at the back right; one small white handled sauce cup of red ketchup near the center. Preserve the modest cafe portion and this actual arrangement. The real serving has NO bacon, NO baked beans, NO grilled tomato halves, NO mushrooms, NO herb garnish: do not substitute a generic British breakfast. Keep the established beige stone surface and soft menu lighting, not the screenshot's glossy white table."
+    },
+    {
+      "id": "5dddd946-08c3-44cc-8ae9-52318adec320",
+      "name": "Боул с курицей",
+      "mediaId": "d735be9b-62e3-5bb4-a7cf-0d131b332b2e",
+      "previousPath": "catalog-v1/bowls-bowl-chicken.webp",
+      "path": "catalog-v1/bowls-bowl-chicken-serving-v2.webp",
+      "thumbPath": "catalog-v1/bowls-bowl-chicken-serving-v2-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 278832,
+      "sha256": "b40288bf7542a76079c954c5ca95065874e4e4133a38b86b3bd3250bce3cd5ae",
+      "sourceSha256": "04e17e1cef6883ad148de61d435502330895fb5c0173654d03313565c780d79c",
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 defines the EXISTING MENU ENVIRONMENT ONLY: preserve its pale warm-beige limestone tabletop, gentle warm-neutral colour grading, natural window daylight from upper left and soft shadows. Reference image 2 is the OWNER'S ACTUAL SERVING REFERENCE: ignore all screenshot/WhatsApp interface, dark margins, napkin, cutlery and background; use only the real food, proportions, serving vessel and arrangement. Make a clean believable commercial photograph of the owner's serving in the established beige stone environment. Single plate or shallow bowl only, centered, elevated three-quarter camera around 55 degrees. Show the entire vessel with breathing room, all food fits in the central square for a safe mobile crop. Natural handmade irregularities, detailed edible textures, realistic serving size, restrained highlights, no glossy CGI, no oversaturation. No text, logo, watermark, UI, hands, cutlery, napkin, extra props or scattered decorative ingredients. Subject: chicken bowl with the exact rustic cafe presentation of reference 2. A shallow warm-white ceramic bowl with a thin ochre-gold rim, not a deep tall poke bowl. A low rice base mostly concealed by the toppings. Distinct simple sections: halved red cherry tomatoes at the back left, chunky cucumber half-moons on the right, pale-green torn lettuce with white ribs across the left and middle, a modest cluster of large irregular golden pan-fried chicken fillet pieces at the front. Chicken is cut in thick rough short pieces with a naturally browned lightly crisp exterior and pale fibrous interiors, NOT a perfect fan of thin grilled breast slices. A few uneven thin drizzles of dark glossy bowl sauce and scattered black and white sesame seeds over the food, like the actual serving. No big mound of visible rice, no cilantro bouquet, no avocado, no corn, no cabbage, no additional toppings. Match the practical generous vegetable proportions and irregular chicken pieces in reference 2."
+    },
+    {
+      "id": "474bdb42-8c45-4fcf-b18c-285d5fb86aa8",
+      "name": "Боул с креветками",
+      "mediaId": "d4beddc2-249a-5d5d-9754-34207ba39dd1",
+      "previousPath": "catalog-v1/bowls-bowl-shrimp.webp",
+      "path": "catalog-v1/bowls-bowl-shrimp-serving-v2.webp",
+      "thumbPath": "catalog-v1/bowls-bowl-shrimp-serving-v2-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 275518,
+      "sha256": "23d2c90b1922a49727a70f41d08a7575e17f190564aebfbb400f011c1b55b35f",
+      "sourceSha256": "f9cd27d35451552d84c211c10ab9c2fa96722dd9ce43214686a96c0662950ece",
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 defines the EXISTING MENU ENVIRONMENT ONLY: preserve its pale warm-beige limestone tabletop, gentle warm-neutral colour grading, natural window daylight from upper left and soft shadows. Reference image 2 is the OWNER'S ACTUAL SERVING REFERENCE: ignore all screenshot/WhatsApp interface, dark margins, napkin, cutlery and background; use only the real food, proportions, serving vessel and arrangement. Make a clean believable commercial photograph of the owner's serving in the established beige stone environment. Single plate or shallow bowl only, centered, elevated three-quarter camera around 55 degrees. Show the entire vessel with breathing room, all food fits in the central square for a safe mobile crop. Natural handmade irregularities, detailed edible textures, realistic serving size, restrained highlights, no glossy CGI, no oversaturation. No text, logo, watermark, UI, hands, cutlery, napkin, extra props or scattered decorative ingredients. Subject: shrimp variation of the owner's bowl in reference 2. Keep the SAME shallow warm-white ceramic bowl with thin ochre-gold rim, same proportions, same simple sectioned arrangement of cherry tomato halves at the back left, chunky cucumber half-moons on the right, torn pale-green lettuce with white ribs over the left and middle. Low white rice base mostly concealed by the toppings. In place of the golden chicken pieces, put a modest serving of six naturally curled peeled pan-seared shrimp at the front, warm coral-pink with light golden edges and believable moist texture. Tuck two modest avocado slices partly under the cucumber to reflect this menu variant. Uneven thin drizzles of dark bowl sauce and sparse black and white sesame seeds, like the actual chicken bowl. This is the same dish family with changed protein, not a generic elaborate poke bowl. No chicken, no corn, no edamame, no cilantro bouquet, no exaggerated rice mound or unrelated ingredients."
+    },
+    {
+      "id": "3929cfa5-501e-4933-83e4-c3c6f7b2ba48",
+      "name": "Боул с сёмгой",
+      "mediaId": "1eda8826-b05f-58cb-9f20-66ec16a6230a",
+      "previousPath": "catalog-v1/remaining-salmon-bowl.webp",
+      "path": "catalog-v1/bowls-bowl-salmon-serving-v2.webp",
+      "thumbPath": "catalog-v1/bowls-bowl-salmon-serving-v2-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 256370,
+      "sha256": "3ff59256e6d8fb40da66c9689fa1874d32499bf3496d2f0cff38988149ddb143",
+      "sourceSha256": "8d277e954827f486248339965eafb7dd8fcd3ad04012d37a5e94c2f9102ca50d",
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 defines the EXISTING MENU ENVIRONMENT ONLY: preserve its pale warm-beige limestone tabletop, gentle warm-neutral colour grading, natural window daylight from upper left and soft shadows. Reference image 2 is the OWNER'S ACTUAL SERVING REFERENCE: ignore all screenshot/WhatsApp interface, dark margins, napkin, cutlery and background; use only the real food, proportions, serving vessel and arrangement. Make a clean believable commercial photograph of the owner's serving in the established beige stone environment. Single plate or shallow bowl only, centered, elevated three-quarter camera around 55 degrees. Show the entire vessel with breathing room, all food fits in the central square for a safe mobile crop. Natural handmade irregularities, detailed edible textures, realistic serving size, restrained highlights, no glossy CGI, no oversaturation. No text, logo, watermark, UI, hands, cutlery, napkin, extra props or scattered decorative ingredients. Subject: salmon variation of the owner's bowl in reference 2. Keep the SAME shallow warm-white ceramic bowl with thin ochre-gold rim, same realistic portion and sectioned arrangement: halved red cherry tomatoes at the back left, chunky cucumber half-moons on the right, torn pale-green lettuce with white ribs across the left and middle. A low white rice base mostly hidden under the toppings. Replace the chicken with a modest serving of five irregular bite-size salmon fillet pieces at the front, natural salmon-pink interiors and lightly seared golden edges with real fish flake texture. Uneven fine drizzles of dark bowl sauce and a little black and white sesame, as in the actual chicken bowl. Keep this simple consistent cafe serving. No chicken, no shrimp, no corn, no edamame, no decorative cilantro bouquet, no large rice mound or unrelated garnish."
+    },
+    {
+      "id": "352ae461-8bfd-4495-8a52-ec51bfbae534",
+      "name": "Пицца фри",
+      "mediaId": "9ff74bfa-605c-598c-84ca-720d41299690",
+      "previousPath": "catalog-v1/remaining-pizza-fries.webp",
+      "path": "catalog-v1/remaining-pizza-fries-serving-v2.webp",
+      "thumbPath": "catalog-v1/remaining-pizza-fries-serving-v2-thumb.webp",
+      "width": 1400,
+      "height": 933,
+      "size": 269972,
+      "sha256": "b81769b7be75e3339a34b3fd85a1fbabdc4c84011adddf0d98968c736613773d",
+      "sourceSha256": "a197c7d5b70c571ec2350e7324521fe5572da58b9e03a8d6c2db559469a817a8",
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 defines the EXISTING MENU ENVIRONMENT ONLY: preserve its pale warm-beige limestone tabletop, gentle warm-neutral colour grading, natural window daylight from upper left and soft shadows. Reference image 2 is the OWNER'S ACTUAL SERVING REFERENCE: ignore all screenshot/WhatsApp interface, dark margins, napkin, cutlery and background; use only the real food, proportions, serving vessel and arrangement. Make a clean believable commercial photograph of the owner's serving in the established beige stone environment. Single plate or shallow bowl only, centered, elevated three-quarter camera around 55 degrees. Show the entire vessel with breathing room, all food fits in the central square for a safe mobile crop. Natural handmade irregularities, detailed edible textures, realistic serving size, restrained highlights, no glossy CGI, no oversaturation. No text, logo, watermark, UI, hands, cutlery, napkin, extra props or scattered decorative ingredients. Subject: a whole cafe French-fries pizza faithful to reference 2. Round everyday thin-to-medium pizza with a modest golden browned rim, NOT an inflated Neapolitan crust. The surface is generously covered edge-to-edge with melted mozzarella and MANY irregular thick golden potato fries, lightly browned at the ends. Small cooked chicken pieces mostly tucked under the fries and cheese. A thin warm-yellow cheese sauce zigzag across the whole pizza, as in the real serving. The topping should look like the supplied actual cafe pizza: full, naturally irregular and cheesy, not a sparse decorative arrangement of five fries, giant chicken cubes and white mayonnaise stripes. Eight subtle cut lines, no removed slice. Place the whole pizza on a plain broad warm-ivory ceramic serving plate in the existing pale beige limestone menu setting. Preserve the pizza food identity from reference 2; no screenshot interface, wooden board, patterned paper, chairs, wall light or restaurant interior. Avoid burnt black spots, extra vegetables, basil, olives, parsley or scattered garnishes."
+    }
+  ]
+}

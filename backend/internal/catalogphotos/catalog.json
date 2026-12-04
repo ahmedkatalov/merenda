@@ -38,12 +38,13 @@
       "category": "Завтраки — целый день",
       "description": "Яичница, бекон, сосиски, запечённая фасоль, томаты гриль, тосты",
       "mediaId": "dae8612f-5d59-5634-a8a8-3d901624d237",
-      "path": "catalog-v1/breakfast-english-breakfast.webp",
-      "thumbPath": "catalog-v1/breakfast-english-breakfast-thumb.webp",
+      "path": "catalog-v1/breakfast-english-breakfast-serving-v2.webp",
+      "thumbPath": "catalog-v1/breakfast-english-breakfast-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 248182,
-      "prompt": "Use case: photorealistic-natural. Asset type: individual premium cafe menu photograph, high resolution landscape 3:2. The supplied image is a STYLE REFERENCE ONLY: keep the same pale warm limestone table, matte warm-white ceramics, soft window daylight from upper left, gentle shadows and warm-neutral editorial food photography. Replace the reference food COMPLETELY with the requested menu item. Photograph a single believable cafe serving, centered, 45-degree three-quarter camera, the entire plate/bowl/glass within frame and generous margin so the food survives a square crop. Crisp detailed ingredients, realistic textures, refined restrained plating. No text, logos, labels, hands, cutlery, tablecloth, scattered decorative ingredients or unrelated food. Tiny matching sauce ramekins allowed only when explicitly part of the dish. Subject: Английский завтрак. Menu category: Завтраки — целый день. Exact ingredients/description: Яичница, бекон, сосиски, запечённая фасоль, томаты гриль, тосты. "
+      "size": 269406,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 defines the EXISTING MENU ENVIRONMENT ONLY: preserve its pale warm-beige limestone tabletop, gentle warm-neutral colour grading, natural window daylight from upper left and soft shadows. Reference image 2 is the OWNER'S ACTUAL SERVING REFERENCE: ignore all screenshot/WhatsApp interface, dark margins, napkin, cutlery and background; use only the real food, proportions, serving vessel and arrangement. Make a clean believable commercial photograph of the owner's serving in the established beige stone environment. Single plate or shallow bowl only, centered, elevated three-quarter camera around 55 degrees. Show the entire vessel with breathing room, all food fits in the central square for a safe mobile crop. Natural handmade irregularities, detailed edible textures, realistic serving size, restrained highlights, no glossy CGI, no oversaturation. No text, logo, watermark, UI, hands, cutlery, napkin, extra props or scattered decorative ingredients. Subject: the English breakfast in reference 2, recreated faithfully. Use a shallow warm-white ceramic dinner plate with fine brown speckles and a thin ochre-gold rim as in the actual serving. Two sunny-side-up fried eggs with adjoining whites, yellow yolks and delicate browned edges across the front; two long deeply browned scored beef sausages along the left; a small pile of fresh cucumber half-moons and tomato pieces at the back; two overlapping triangular grill-marked toast halves at the back right; one small white handled sauce cup of red ketchup near the center. Preserve the modest cafe portion and this actual arrangement. The real serving has NO bacon, NO baked beans, NO grilled tomato halves, NO mushrooms, NO herb garnish: do not substitute a generic British breakfast. Keep the established beige stone surface and soft menu lighting, not the screenshot's glossy white table.",
+      "servingReference": "Owner-provided serving references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "f91a3892-b9f9-4176-a12a-8151e4597cfb",
@@ -276,12 +277,13 @@
       "category": "Боулы",
       "description": "Куриное филе, рис для суши, огурцы, помидоры черри, айсберг, зелень, кунжут, соус для боула",
       "mediaId": "d735be9b-62e3-5bb4-a7cf-0d131b332b2e",
-      "path": "catalog-v1/bowls-bowl-chicken.webp",
-      "thumbPath": "catalog-v1/bowls-bowl-chicken-thumb.webp",
+      "path": "catalog-v1/bowls-bowl-chicken-serving-v2.webp",
+      "thumbPath": "catalog-v1/bowls-bowl-chicken-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 271462,
-      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual product photo for the Merenda cafe menu. Unified series art direction: a single matte warm-ivory ceramic plate or shallow bowl on a pale warm-beige limestone tabletop, no tablecloth. Soft natural window light from upper left, gentle shadows to lower right, restrained warm-neutral color grading, 70mm commercial food photography at a 45-degree overhead three-quarter angle. Centered complete vessel with generous margins, all food within center square crop. Believable single cafe portion with precise appetizing ingredient texture. For drinks use a clear glass or matching ivory cup appropriate to the item. No hands, text, logos, watermark, cutlery, decorative scattered ingredients or unrelated food. Dips in tiny matching ramekins only when part of the recipe. Subject: Боул с курицей. Category: Боулы. Ingredients: Куриное филе, рис для суши, огурцы, помидоры черри, айсберг, зелень, кунжут, соус для боула."
+      "size": 278832,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 defines the EXISTING MENU ENVIRONMENT ONLY: preserve its pale warm-beige limestone tabletop, gentle warm-neutral colour grading, natural window daylight from upper left and soft shadows. Reference image 2 is the OWNER'S ACTUAL SERVING REFERENCE: ignore all screenshot/WhatsApp interface, dark margins, napkin, cutlery and background; use only the real food, proportions, serving vessel and arrangement. Make a clean believable commercial photograph of the owner's serving in the established beige stone environment. Single plate or shallow bowl only, centered, elevated three-quarter camera around 55 degrees. Show the entire vessel with breathing room, all food fits in the central square for a safe mobile crop. Natural handmade irregularities, detailed edible textures, realistic serving size, restrained highlights, no glossy CGI, no oversaturation. No text, logo, watermark, UI, hands, cutlery, napkin, extra props or scattered decorative ingredients. Subject: chicken bowl with the exact rustic cafe presentation of reference 2. A shallow warm-white ceramic bowl with a thin ochre-gold rim, not a deep tall poke bowl. A low rice base mostly concealed by the toppings. Distinct simple sections: halved red cherry tomatoes at the back left, chunky cucumber half-moons on the right, pale-green torn lettuce with white ribs across the left and middle, a modest cluster of large irregular golden pan-fried chicken fillet pieces at the front. Chicken is cut in thick rough short pieces with a naturally browned lightly crisp exterior and pale fibrous interiors, NOT a perfect fan of thin grilled breast slices. A few uneven thin drizzles of dark glossy bowl sauce and scattered black and white sesame seeds over the food, like the actual serving. No big mound of visible rice, no cilantro bouquet, no avocado, no corn, no cabbage, no additional toppings. Match the practical generous vegetable proportions and irregular chicken pieces in reference 2.",
+      "servingReference": "Owner-provided serving references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "474bdb42-8c45-4fcf-b18c-285d5fb86aa8",
@@ -290,12 +292,13 @@
       "category": "Боулы",
       "description": "Рис, креветки, авокадо, овощи, соус",
       "mediaId": "d4beddc2-249a-5d5d-9754-34207ba39dd1",
-      "path": "catalog-v1/bowls-bowl-shrimp.webp",
-      "thumbPath": "catalog-v1/bowls-bowl-shrimp-thumb.webp",
+      "path": "catalog-v1/bowls-bowl-shrimp-serving-v2.webp",
+      "thumbPath": "catalog-v1/bowls-bowl-shrimp-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 249930,
-      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual product photo for the Merenda cafe menu. Unified series art direction: a single matte warm-ivory ceramic plate or shallow bowl on a pale warm-beige limestone tabletop, no tablecloth. Soft natural window light from upper left, gentle shadows to lower right, restrained warm-neutral color grading, 70mm commercial food photography at a 45-degree overhead three-quarter angle. Centered complete vessel with generous margins, all food within center square crop. Believable single cafe portion with precise appetizing ingredient texture. For drinks use a clear glass or matching ivory cup appropriate to the item. No hands, text, logos, watermark, cutlery, decorative scattered ingredients or unrelated food. Dips in tiny matching ramekins only when part of the recipe. Subject: Боул с креветками. Category: Боулы. Ingredients: Рис, креветки, авокадо, овощи, соус."
+      "size": 275518,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 defines the EXISTING MENU ENVIRONMENT ONLY: preserve its pale warm-beige limestone tabletop, gentle warm-neutral colour grading, natural window daylight from upper left and soft shadows. Reference image 2 is the OWNER'S ACTUAL SERVING REFERENCE: ignore all screenshot/WhatsApp interface, dark margins, napkin, cutlery and background; use only the real food, proportions, serving vessel and arrangement. Make a clean believable commercial photograph of the owner's serving in the established beige stone environment. Single plate or shallow bowl only, centered, elevated three-quarter camera around 55 degrees. Show the entire vessel with breathing room, all food fits in the central square for a safe mobile crop. Natural handmade irregularities, detailed edible textures, realistic serving size, restrained highlights, no glossy CGI, no oversaturation. No text, logo, watermark, UI, hands, cutlery, napkin, extra props or scattered decorative ingredients. Subject: shrimp variation of the owner's bowl in reference 2. Keep the SAME shallow warm-white ceramic bowl with thin ochre-gold rim, same proportions, same simple sectioned arrangement of cherry tomato halves at the back left, chunky cucumber half-moons on the right, torn pale-green lettuce with white ribs over the left and middle. Low white rice base mostly concealed by the toppings. In place of the golden chicken pieces, put a modest serving of six naturally curled peeled pan-seared shrimp at the front, warm coral-pink with light golden edges and believable moist texture. Tuck two modest avocado slices partly under the cucumber to reflect this menu variant. Uneven thin drizzles of dark bowl sauce and sparse black and white sesame seeds, like the actual chicken bowl. This is the same dish family with changed protein, not a generic elaborate poke bowl. No chicken, no corn, no edamame, no cilantro bouquet, no exaggerated rice mound or unrelated ingredients.",
+      "servingReference": "Owner-provided serving references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "833259df-2ed9-4e2c-9ba3-22a094acb8e7",
@@ -1284,12 +1287,12 @@
       "category": "Фастфуд",
       "description": "Булочка с кунжутом, говяжья котлета, салат, томат, маринованный огурец, лук, бургерный соус",
       "mediaId": "9462daa3-b5cd-52f4-95f1-582aa5d0dcb8",
-      "path": "catalog-v1/fast-food-burgers-classic-beef-burger.webp",
-      "thumbPath": "catalog-v1/fast-food-burgers-classic-beef-burger-thumb.webp",
+      "path": "catalog-v1/fast-food-burgers-classic-beef-burger-serving-v2.webp",
+      "thumbPath": "catalog-v1/fast-food-burgers-classic-beef-burger-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 195130,
-      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Классический бургер. Exact recipe: Булочка с кунжутом, говяжья котлета, салат, томат, маринованный огурец, лук, бургерный соус. ONE burger with a single beef patty, sesame bun, lettuce, tomato, pickles, onion and burger sauce. NO cheese, no fries.",
+      "size": 172576,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 is the EXISTING MENU ENVIRONMENT ONLY: preserve its warm pale-beige limestone tabletop, matte warm-ivory ceramic plate, natural window light from upper left, soft shadows and restrained warm-neutral grading. Reference image 2 is the OWNER'S BURGER SHAPE/ASSEMBLY REFERENCE: use the compact ordinary fast-food proportions and soft buns, ignore all interface icons, text, white/checkerboard background, screenshot borders and branding. Create a fresh believable food photograph of a practical everyday burger in that existing beige cafe environment. ONE burger only on ONE plate, no sides. Low three-quarter camera around 25 degrees above the table, visible filling, entire plate inside frame with generous margins, burger safely inside the central square for a phone crop. Burger is wider than tall, compact low layers resting on each other, no gaps, a soft lightly golden bun with fine bread pores, modest realistic patty thickness, tiny imperfections. Natural edible food, no hard cracked artisan roll, no glossy plastic brioche, no enormous gourmet meat patty, no tall display tower, no dripping cheese curtains or dripping sauce, no oversaturation or CGI appearance. No hands, cutlery, napkin, paper, wrappers, text, logos, watermark, extra props, fries, sauce cup or scattered garnish. Subject: A CLASSIC HAMBURGER matching the simple compact assembly in owner reference 2. A soft lightly toasted low-dome golden sesame bun, ONE modest fairly thin browned beef patty, pickle slices or a small amount of chopped pickled cucumber, a little ketchup and a thin layer of light orange burger sauce on the lower bun. Almost all the filling is the single patty and pickles; the bun rests directly on it. Round broad soft bun rather than a tall artisan dome. NO cheese, NO tomato slices, NO big lettuce leaves, NO thick raw onion rings. Keep the pattie's natural texture and the photographed simple fast-food silhouette.",
       "matchAliases": [
         "burger",
         "burgerklassicheskiy",
@@ -1300,7 +1303,8 @@
         "гамбургер",
         "классическийбургер",
         "классическийгамбургер"
-      ]
+      ],
+      "servingReference": "Owner-selected compact burger examples and restaurant menu references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "a80c347e-c704-5a87-a52d-e6fd1acf02cc",
@@ -1309,18 +1313,19 @@
       "category": "Фастфуд",
       "description": "Булочка с кунжутом, говяжья котлета, чеддер, салат, томат, маринованный огурец, бургерный соус",
       "mediaId": "8c7635e6-cfe2-5113-bfa5-81df873e8243",
-      "path": "catalog-v1/fast-food-burgers-cheeseburger.webp",
-      "thumbPath": "catalog-v1/fast-food-burgers-cheeseburger-thumb.webp",
+      "path": "catalog-v1/fast-food-burgers-cheeseburger-serving-v2.webp",
+      "thumbPath": "catalog-v1/fast-food-burgers-cheeseburger-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 174492,
-      "prompt": "Use case: photorealistic-natural. Asset: one high-resolution landscape 3:2 cafe menu photograph. The reference image is the EXACT environment/style reference: retain its pale warm limestone tabletop, warm-white matte ceramic plate, soft natural light from upper left, warm neutral color balance and calm cafe setting. Change the food to ONE ordinary cafe CHEESEBURGER: toasted sesame bun, one hand-formed grilled beef patty, one naturally melted cheddar slice, lettuce, tomato slice, pickle slices, a little burger sauce. No side dish. Food should look like a real freshly prepared cafe serving photographed on a good camera, not an advertisement render: modest normal portion, gently uneven bun, slightly irregular patty edges, relaxed non-perfect layers, realistic toasted bread pores and meat texture, restrained moisture and cheese, natural non-uniform ingredients. No plastic shine, no dramatic cheese drips, no giant burger tower, no oversaturation or synthetic sharpening. A 45-degree three-quarter camera angle lets the filling be visible. Entire plate inside frame with generous margins, food kept within central square crop. Do not change the surrounding style. No extra props, hands, cutlery, branded wrappers, labels, text or watermark.",
+      "size": 184958,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 is the EXISTING MENU ENVIRONMENT ONLY: preserve its warm pale-beige limestone tabletop, matte warm-ivory ceramic plate, natural window light from upper left, soft shadows and restrained warm-neutral grading. Reference image 2 is the OWNER'S BURGER SHAPE/ASSEMBLY REFERENCE: use the compact ordinary fast-food proportions and soft buns, ignore all interface icons, text, white/checkerboard background, screenshot borders and branding. Create a fresh believable food photograph of a practical everyday burger in that existing beige cafe environment. ONE burger only on ONE plate, no sides. Low three-quarter camera around 25 degrees above the table, visible filling, entire plate inside frame with generous margins, burger safely inside the central square for a phone crop. Burger is wider than tall, compact low layers resting on each other, no gaps, a soft lightly golden bun with fine bread pores, modest realistic patty thickness, tiny imperfections. Natural edible food, no hard cracked artisan roll, no glossy plastic brioche, no enormous gourmet meat patty, no tall display tower, no dripping cheese curtains or dripping sauce, no oversaturation or CGI appearance. No hands, cutlery, napkin, paper, wrappers, text, logos, watermark, extra props, fries, sauce cup or scattered garnish. Subject: A SIMPLE COMPACT CHEESEBURGER closely matching owner reference 2: smooth SOFT PLAIN UNSEEDED low-dome golden bun, ONE fairly thin browned beef patty, ONE square slice of yellow cheddar naturally softened around the patty edge, a few pickle slices, tiny chopped onion, a restrained amount of ketchup and mustard. Low compact sandwich, bun sitting directly on the pickles and cheese. No lettuce, no tomato, no sesame on this plain cheeseburger bun. The cheese is a normal thin slice with one small folded edge, not a dripping sauce. Preserve the modest fast-food proportions of the reference.",
       "matchAliases": [
         "cheeseburger",
         "chizburger",
         "бургерссыром",
         "чизбургер"
-      ]
+      ],
+      "servingReference": "Owner-selected compact burger examples and restaurant menu references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "4e555039-976d-5c8f-b3b9-e5a959e6de29",
@@ -1329,17 +1334,18 @@
       "category": "Фастфуд",
       "description": "Булочка с кунжутом, две говяжьи котлеты, двойной чеддер, маринованный огурец, лук, бургерный соус",
       "mediaId": "628d091d-3d99-5137-9b71-9d2f4b4fc044",
-      "path": "catalog-v1/fast-food-burgers-double-cheeseburger.webp",
-      "thumbPath": "catalog-v1/fast-food-burgers-double-cheeseburger-thumb.webp",
+      "path": "catalog-v1/fast-food-burgers-double-cheeseburger-serving-v2.webp",
+      "thumbPath": "catalog-v1/fast-food-burgers-double-cheeseburger-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 192158,
-      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Двойной чизбургер. Exact recipe: Булочка с кунжутом, две говяжьи котлеты, двойной чеддер, маринованный огурец, лук, бургерный соус. ONE normal-sized double cheeseburger with TWO modest beef patties, two naturally melted cheddar slices, pickles, onion and burger sauce, sesame bun. No giant tower.",
+      "size": 165168,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 is the EXISTING MENU ENVIRONMENT ONLY: preserve its warm pale-beige limestone tabletop, matte warm-ivory ceramic plate, natural window light from upper left, soft shadows and restrained warm-neutral grading. Reference image 2 is the OWNER'S BURGER SHAPE/ASSEMBLY REFERENCE: use the compact ordinary fast-food proportions and soft buns, ignore all interface icons, text, white/checkerboard background, screenshot borders and branding. Create a fresh believable food photograph of a practical everyday burger in that existing beige cafe environment. ONE burger only on ONE plate, no sides. Low three-quarter camera around 25 degrees above the table, visible filling, entire plate inside frame with generous margins, burger safely inside the central square for a phone crop. Burger is wider than tall, compact low layers resting on each other, no gaps, a soft lightly golden bun with fine bread pores, modest realistic patty thickness, tiny imperfections. Natural edible food, no hard cracked artisan roll, no glossy plastic brioche, no enormous gourmet meat patty, no tall display tower, no dripping cheese curtains or dripping sauce, no oversaturation or CGI appearance. No hands, cutlery, napkin, paper, wrappers, text, logos, watermark, extra props, fries, sauce cup or scattered garnish. Subject: A compact DOUBLE CHEESEBURGER, a realistic two-patty variation of owner reference 2 and the ordinary double cheeseburgers seen in official fast-food menus. Soft plain lightly golden UNSEEDED bun, exactly TWO fairly thin browned beef patties, exactly TWO thin cheddar slices, a few pickles, tiny chopped onion, little ketchup and mustard. Two meat layers should be clearly visible, but compressed into a comfortable handheld sandwich with total height at most about two thirds of bun width. No lettuce, no tomato, no bacon, no third bun layer and no towering thick patties.",
       "matchAliases": [
         "doublecheeseburger",
         "dvoynoychizburger",
         "двойнойчизбургер"
-      ]
+      ],
+      "servingReference": "Owner-selected compact burger examples and restaurant menu references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "84bbc445-e5f5-5fd2-a5df-a0ca72f39e3e",
@@ -1348,19 +1354,20 @@
       "category": "Фастфуд",
       "description": "Булочка с кунжутом, куриное филе в хрустящей панировке, салат, томат, чесночный соус",
       "mediaId": "0e2181e7-ea94-5574-9c5a-41b87236931f",
-      "path": "catalog-v1/fast-food-burgers-chicken-burger.webp",
-      "thumbPath": "catalog-v1/fast-food-burgers-chicken-burger-thumb.webp",
+      "path": "catalog-v1/fast-food-burgers-chicken-burger-serving-v2.webp",
+      "thumbPath": "catalog-v1/fast-food-burgers-chicken-burger-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 213234,
-      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Чикенбургер. Exact recipe: Булочка с кунжутом, куриное филе в хрустящей панировке, салат, томат, чесночный соус. ONE chicken burger with crispy breaded chicken fillet, lettuce, tomato, garlic sauce and sesame bun. No beef and no cheese.",
+      "size": 190410,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 is the EXISTING MENU ENVIRONMENT ONLY: preserve its warm pale-beige limestone tabletop, matte warm-ivory ceramic plate, natural window light from upper left, soft shadows and restrained warm-neutral grading. Reference image 2 is the OWNER'S BURGER SHAPE/ASSEMBLY REFERENCE: use the compact ordinary fast-food proportions and soft buns, ignore all interface icons, text, white/checkerboard background, screenshot borders and branding. Create a fresh believable food photograph of a practical everyday burger in that existing beige cafe environment. ONE burger only on ONE plate, no sides. Low three-quarter camera around 25 degrees above the table, visible filling, entire plate inside frame with generous margins, burger safely inside the central square for a phone crop. Burger is wider than tall, compact low layers resting on each other, no gaps, a soft lightly golden bun with fine bread pores, modest realistic patty thickness, tiny imperfections. Natural edible food, no hard cracked artisan roll, no glossy plastic brioche, no enormous gourmet meat patty, no tall display tower, no dripping cheese curtains or dripping sauce, no oversaturation or CGI appearance. No hands, cutlery, napkin, paper, wrappers, text, logos, watermark, extra props, fries, sauce cup or scattered garnish. Subject: A COMPACT CHICKEN BURGER matching the main burger pictured in owner reference 2. Soft golden sesame bun, ONE round modestly thick chicken patty with fine golden crisp breading, one thin cheddar slice above the chicken, one thin fresh tomato slice, a small frill of green lettuce below, a modest amount of light creamy sauce. The breaded chicken is normal round fillet-patty size, about the width of the bun, not a huge irregular tender hanging far out. Bun and filling are low and comfortably handheld, with no artificial stacked gaps. Clearly chicken rather than beef, natural breadcrumbs, no extreme craggy orange crust or mayonnaise drips.",
       "matchAliases": [
         "chickenburger",
         "chikenburger",
         "бургерскурицей",
         "куриныйбургер",
         "чикенбургер"
-      ]
+      ],
+      "servingReference": "Owner-selected compact burger examples and restaurant menu references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "b6e323ab-8b41-5824-a295-f3564412d49a",
@@ -1369,18 +1376,19 @@
       "category": "Фастфуд",
       "description": "Булочка с кунжутом, говяжья котлета, чеддер, жареный лук, маринованный огурец, соус BBQ",
       "mediaId": "1548c5f1-1ca9-57b4-b5fc-540e9d5dce6d",
-      "path": "catalog-v1/fast-food-burgers-bbq-burger.webp",
-      "thumbPath": "catalog-v1/fast-food-burgers-bbq-burger-thumb.webp",
+      "path": "catalog-v1/fast-food-burgers-bbq-burger-serving-v2.webp",
+      "thumbPath": "catalog-v1/fast-food-burgers-bbq-burger-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 221666,
-      "prompt": "Use case: photorealistic-natural. High-resolution landscape 3:2 individual cafe menu photo. The supplied image is an ENVIRONMENT REFERENCE: preserve the same pale warm limestone tabletop, matte warm-white ceramic plate or bowl, soft diffused daylight from upper left, gentle shadows and warm neutral colors. Replace ONLY the food with the requested dish. A real, ordinary cafe portion photographed on a 70mm lens at a three-quarter 45-degree angle, full vessel within frame and generous margin, food within center square crop. Real bread pores, irregular crust, relaxed non-perfect assembly and naturally varied ingredients. No plastic shine, exaggerated glaze, oversaturation, CGI render look, artificial sharpening, dramatic steam or flawless geometric food. Preserve the old setting. No hands, cutlery, labels, text, wrappers, props or unrelated side dishes. A tiny matching sauce ramekin only when named in the recipe. Subject: Бургер BBQ. Exact recipe: Булочка с кунжутом, говяжья котлета, чеддер, жареный лук, маринованный огурец, соус BBQ. ONE beef burger with cheddar, fried onions, pickles and BBQ sauce on sesame bun. NO bacon, no extra sides.",
+      "size": 187310,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 is the EXISTING MENU ENVIRONMENT ONLY: preserve its warm pale-beige limestone tabletop, matte warm-ivory ceramic plate, natural window light from upper left, soft shadows and restrained warm-neutral grading. Reference image 2 is the OWNER'S BURGER SHAPE/ASSEMBLY REFERENCE: use the compact ordinary fast-food proportions and soft buns, ignore all interface icons, text, white/checkerboard background, screenshot borders and branding. Create a fresh believable food photograph of a practical everyday burger in that existing beige cafe environment. ONE burger only on ONE plate, no sides. Low three-quarter camera around 25 degrees above the table, visible filling, entire plate inside frame with generous margins, burger safely inside the central square for a phone crop. Burger is wider than tall, compact low layers resting on each other, no gaps, a soft lightly golden bun with fine bread pores, modest realistic patty thickness, tiny imperfections. Natural edible food, no hard cracked artisan roll, no glossy plastic brioche, no enormous gourmet meat patty, no tall display tower, no dripping cheese curtains or dripping sauce, no oversaturation or CGI appearance. No hands, cutlery, napkin, paper, wrappers, text, logos, watermark, extra props, fries, sauce cup or scattered garnish. Subject: A compact BBQ BEEF BURGER in the same simple realistic fast-food family. Soft low-dome golden sesame bun, ONE modest browned beef patty, one normal thin cheddar slice, a small amount of golden fried onion strands, a few pickle slices and a restrained ribbon of dark brown barbecue sauce. The fried onions are a thin topping, not several huge onion-ring towers. Low relaxed layers, no bacon, no giant lettuce bouquet, no tomato stack, no extra patty, no excessive sauce or fries.",
       "matchAliases": [
         "bbqburger",
         "bbqбургер",
         "burgerbbq",
         "бургерbbq"
-      ]
+      ],
+      "servingReference": "Owner-selected compact burger examples and restaurant menu references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "494560c7-44dc-546a-9b10-0eab46468e33",
@@ -1615,12 +1623,13 @@
       "category": "Боулы",
       "description": "",
       "mediaId": "1eda8826-b05f-58cb-9f20-66ec16a6230a",
-      "path": "catalog-v1/remaining-salmon-bowl.webp",
-      "thumbPath": "catalog-v1/remaining-salmon-bowl-thumb.webp",
+      "path": "catalog-v1/bowls-bowl-salmon-serving-v2.webp",
+      "thumbPath": "catalog-v1/bowls-bowl-salmon-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 269712,
-      "prompt": "Use case: photorealistic-natural. Asset type: high quality individual cafe menu photo, landscape 3:2. The supplied image is ONLY an environment and lighting reference. Preserve the pale warm beige limestone tabletop, matte warm ivory ceramic plate or shallow bowl, soft natural daylight from upper left, warm neutral colour grading, subtle shadows and natural editorial photographic texture. Completely replace the reference dish with the requested food. Camera: 45-degree overhead three-quarter angle, centered complete plate with clear breathing room, all food within the central square-safe area. Ordinary realistic cafe portion with natural handmade irregularities, detailed edible texture, no plastic shine, no excessive saturation. No hands, labels, text, logos, watermark, cutlery, tablecloth, scattered decorative ingredients or unrelated food. No separate side dishes unless explicitly requested. Subject: A nourishing salmon bowl: cooked salmon fillet pieces, rice, avocado, cucumber, cherry tomatoes and leafy greens arranged in a shallow ivory bowl. Realistic modest cafe portion."
+      "size": 256370,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 defines the EXISTING MENU ENVIRONMENT ONLY: preserve its pale warm-beige limestone tabletop, gentle warm-neutral colour grading, natural window daylight from upper left and soft shadows. Reference image 2 is the OWNER'S ACTUAL SERVING REFERENCE: ignore all screenshot/WhatsApp interface, dark margins, napkin, cutlery and background; use only the real food, proportions, serving vessel and arrangement. Make a clean believable commercial photograph of the owner's serving in the established beige stone environment. Single plate or shallow bowl only, centered, elevated three-quarter camera around 55 degrees. Show the entire vessel with breathing room, all food fits in the central square for a safe mobile crop. Natural handmade irregularities, detailed edible textures, realistic serving size, restrained highlights, no glossy CGI, no oversaturation. No text, logo, watermark, UI, hands, cutlery, napkin, extra props or scattered decorative ingredients. Subject: salmon variation of the owner's bowl in reference 2. Keep the SAME shallow warm-white ceramic bowl with thin ochre-gold rim, same realistic portion and sectioned arrangement: halved red cherry tomatoes at the back left, chunky cucumber half-moons on the right, torn pale-green lettuce with white ribs across the left and middle. A low white rice base mostly hidden under the toppings. Replace the chicken with a modest serving of five irregular bite-size salmon fillet pieces at the front, natural salmon-pink interiors and lightly seared golden edges with real fish flake texture. Uneven fine drizzles of dark bowl sauce and a little black and white sesame, as in the actual chicken bowl. Keep this simple consistent cafe serving. No chicken, no shrimp, no corn, no edamame, no decorative cilantro bouquet, no large rice mound or unrelated garnish.",
+      "servingReference": "Owner-provided serving references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "3970c0d6-d105-49c8-a11d-c60b9123c4c8",
@@ -1839,12 +1848,13 @@
       "category": "Пицца",
       "description": "",
       "mediaId": "9ff74bfa-605c-598c-84ca-720d41299690",
-      "path": "catalog-v1/remaining-pizza-fries.webp",
-      "thumbPath": "catalog-v1/remaining-pizza-fries-thumb.webp",
+      "path": "catalog-v1/remaining-pizza-fries-serving-v2.webp",
+      "thumbPath": "catalog-v1/remaining-pizza-fries-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 263022,
-      "prompt": "Use case: photorealistic-natural. Asset type: high quality individual cafe menu photo, landscape 3:2. The supplied image is ONLY an environment and lighting reference. Preserve the pale warm beige limestone tabletop, matte warm ivory ceramic plate or shallow bowl, soft natural daylight from upper left, warm neutral colour grading, subtle shadows and natural editorial photographic texture. Completely replace the reference dish with the requested food. Camera: 45-degree overhead three-quarter angle, centered complete plate with clear breathing room, all food within the central square-safe area. Ordinary realistic cafe portion with natural handmade irregularities, detailed edible texture, no plastic shine, no excessive saturation. No hands, labels, text, logos, watermark, cutlery, tablecloth, scattered decorative ingredients or unrelated food. No separate side dishes unless explicitly requested. Subject: A whole round pizza topped with a moderate layer of crisp thin French fries, chicken pieces, mozzarella, tomato sauce and a restrained drizzle of creamy sauce. Fries look cooked and edible, not piled extravagantly."
+      "size": 269972,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 defines the EXISTING MENU ENVIRONMENT ONLY: preserve its pale warm-beige limestone tabletop, gentle warm-neutral colour grading, natural window daylight from upper left and soft shadows. Reference image 2 is the OWNER'S ACTUAL SERVING REFERENCE: ignore all screenshot/WhatsApp interface, dark margins, napkin, cutlery and background; use only the real food, proportions, serving vessel and arrangement. Make a clean believable commercial photograph of the owner's serving in the established beige stone environment. Single plate or shallow bowl only, centered, elevated three-quarter camera around 55 degrees. Show the entire vessel with breathing room, all food fits in the central square for a safe mobile crop. Natural handmade irregularities, detailed edible textures, realistic serving size, restrained highlights, no glossy CGI, no oversaturation. No text, logo, watermark, UI, hands, cutlery, napkin, extra props or scattered decorative ingredients. Subject: a whole cafe French-fries pizza faithful to reference 2. Round everyday thin-to-medium pizza with a modest golden browned rim, NOT an inflated Neapolitan crust. The surface is generously covered edge-to-edge with melted mozzarella and MANY irregular thick golden potato fries, lightly browned at the ends. Small cooked chicken pieces mostly tucked under the fries and cheese. A thin warm-yellow cheese sauce zigzag across the whole pizza, as in the real serving. The topping should look like the supplied actual cafe pizza: full, naturally irregular and cheesy, not a sparse decorative arrangement of five fries, giant chicken cubes and white mayonnaise stripes. Eight subtle cut lines, no removed slice. Place the whole pizza on a plain broad warm-ivory ceramic serving plate in the existing pale beige limestone menu setting. Preserve the pizza food identity from reference 2; no screenshot interface, wooden board, patterned paper, chairs, wall light or restaurant interior. Avoid burnt black spots, extra vegetables, basil, olives, parsley or scattered garnishes.",
+      "servingReference": "Owner-provided serving references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "b50fe88e-88b1-49b2-95bf-6bc7ac4df84b",
@@ -2203,12 +2213,13 @@
       "category": "Фаст фуд",
       "description": "",
       "mediaId": "a24956ca-4647-579b-93e2-ca3142cebb2c",
-      "path": "catalog-v1/remaining-fastfood-black-burger.webp",
-      "thumbPath": "catalog-v1/remaining-fastfood-black-burger-thumb.webp",
+      "path": "catalog-v1/remaining-fastfood-black-burger-serving-v2.webp",
+      "thumbPath": "catalog-v1/remaining-fastfood-black-burger-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 220188,
-      "prompt": "Use case: photorealistic-natural. Asset type: high quality individual cafe menu photo, landscape 3:2. The supplied image is ONLY an environment and lighting reference. Preserve the pale warm beige limestone tabletop, matte warm ivory ceramic plate or shallow bowl, soft natural daylight from upper left, warm neutral colour grading, subtle shadows and natural editorial photographic texture. Completely replace the reference dish with the requested food. Camera: 45-degree overhead three-quarter angle, centered complete plate with clear breathing room, all food within the central square-safe area. Ordinary realistic cafe portion with natural handmade irregularities, detailed edible texture, no plastic shine, no excessive saturation. No hands, labels, text, logos, watermark, cutlery, tablecloth, scattered decorative ingredients or unrelated food. No separate side dishes unless explicitly requested. Subject: One black charcoal-bun beef burger, matte naturally baked dark bun with a few sesame seeds, grilled beef patty, cheddar, lettuce, tomato and pickle. Ordinary portion, visible textures, no fries."
+      "size": 176414,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 is the EXISTING MENU ENVIRONMENT ONLY: preserve its warm pale-beige limestone tabletop, matte warm-ivory ceramic plate, natural window light from upper left, soft shadows and restrained warm-neutral grading. Reference image 2 is the OWNER'S BURGER SHAPE/ASSEMBLY REFERENCE: use the compact ordinary fast-food proportions and soft buns, ignore all interface icons, text, white/checkerboard background, screenshot borders and branding. Create a fresh believable food photograph of a practical everyday burger in that existing beige cafe environment. ONE burger only on ONE plate, no sides. Low three-quarter camera around 25 degrees above the table, visible filling, entire plate inside frame with generous margins, burger safely inside the central square for a phone crop. Burger is wider than tall, compact low layers resting on each other, no gaps, a soft lightly golden bun with fine bread pores, modest realistic patty thickness, tiny imperfections. Natural edible food, no hard cracked artisan roll, no glossy plastic brioche, no enormous gourmet meat patty, no tall display tower, no dripping cheese curtains or dripping sauce, no oversaturation or CGI appearance. No hands, cutlery, napkin, paper, wrappers, text, logos, watermark, extra props, fries, sauce cup or scattered garnish. Subject: A realistic BLACK BUN BEEF BURGER. Keep the ordinary compact shape of owner reference 2 but use a soft matte naturally baked charcoal-black bun with a few pale sesame seeds and subtle real bread pores, not a shiny lacquered black surface. One modest browned beef patty, one thin cheddar slice, a little green lettuce, one thin tomato slice, a couple of pickle slices and a small amount of creamy burger sauce. Dark bun, visible warm cheese, small bright vegetable accents. Compact low construction, no bacon, no fries, no tower or neon colors.",
+      "servingReference": "Owner-selected compact burger examples and restaurant menu references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "9af48120-f077-4626-912d-c146c8e0cb8f",
@@ -2259,12 +2270,13 @@
       "category": "Фаст фуд",
       "description": "",
       "mediaId": "bd17c0b4-475e-576e-833a-58eb5cb3fc26",
-      "path": "catalog-v1/remaining-fastfood-kristi-burger.webp",
-      "thumbPath": "catalog-v1/remaining-fastfood-kristi-burger-thumb.webp",
+      "path": "catalog-v1/remaining-fastfood-kristi-burger-serving-v2.webp",
+      "thumbPath": "catalog-v1/remaining-fastfood-kristi-burger-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 189558,
-      "prompt": "Use case: photorealistic-natural. Asset type: high quality individual cafe menu photo, landscape 3:2. The supplied image is ONLY an environment and lighting reference. Preserve the pale warm beige limestone tabletop, matte warm ivory ceramic plate or shallow bowl, soft natural daylight from upper left, warm neutral colour grading, subtle shadows and natural editorial photographic texture. Completely replace the reference dish with the requested food. Camera: 45-degree overhead three-quarter angle, centered complete plate with clear breathing room, all food within the central square-safe area. Ordinary realistic cafe portion with natural handmade irregularities, detailed edible texture, no plastic shine, no excessive saturation. No hands, labels, text, logos, watermark, cutlery, tablecloth, scattered decorative ingredients or unrelated food. No separate side dishes unless explicitly requested. Subject: One medium grilled beef cheeseburger in a soft golden sesame bun with two thin cheddar slices, fresh lettuce, tomato, pickled cucumber and a restrained amount of creamy sauce. Realistic compact height, no fries."
+      "size": 184232,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 is the EXISTING MENU ENVIRONMENT ONLY: preserve its warm pale-beige limestone tabletop, matte warm-ivory ceramic plate, natural window light from upper left, soft shadows and restrained warm-neutral grading. Reference image 2 is the OWNER'S BURGER SHAPE/ASSEMBLY REFERENCE: use the compact ordinary fast-food proportions and soft buns, ignore all interface icons, text, white/checkerboard background, screenshot borders and branding. Create a fresh believable food photograph of a practical everyday burger in that existing beige cafe environment. ONE burger only on ONE plate, no sides. Low three-quarter camera around 25 degrees above the table, visible filling, entire plate inside frame with generous margins, burger safely inside the central square for a phone crop. Burger is wider than tall, compact low layers resting on each other, no gaps, a soft lightly golden bun with fine bread pores, modest realistic patty thickness, tiny imperfections. Natural edible food, no hard cracked artisan roll, no glossy plastic brioche, no enormous gourmet meat patty, no tall display tower, no dripping cheese curtains or dripping sauce, no oversaturation or CGI appearance. No hands, cutlery, napkin, paper, wrappers, text, logos, watermark, extra props, fries, sauce cup or scattered garnish. Subject: A compact cafe BEEF CHEESEBURGER for the menu's existing Kristi burger visual interpretation. Preserve the existing chosen ingredients: ONE modest browned beef patty, two thin naturally softened cheddar slices, a little fresh lettuce, one thin tomato slice, a couple of pickle slices and a small amount of creamy burger sauce. Soft golden low-dome sesame bun as in owner reference 2. The layers rest naturally together, no tall gourmet construction. Normal compact single-burger portion, visibly smaller than the XL variation. No bacon, no fries, no extra patty or unfamiliar added ingredients.",
+      "servingReference": "Owner-selected compact burger examples and restaurant menu references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "8d2ab31a-389b-4c66-a683-bb40ed97ed54",
@@ -2273,12 +2285,13 @@
       "category": "Фаст фуд",
       "description": "",
       "mediaId": "58c758c4-3584-5a9b-a10e-4d1f6579a763",
-      "path": "catalog-v1/remaining-fastfood-max-xl.webp",
-      "thumbPath": "catalog-v1/remaining-fastfood-max-xl-thumb.webp",
+      "path": "catalog-v1/remaining-fastfood-max-xl-serving-v2.webp",
+      "thumbPath": "catalog-v1/remaining-fastfood-max-xl-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 231632,
-      "prompt": "Use case: photorealistic-natural. Asset type: high quality individual cafe menu photo, landscape 3:2. The supplied image is ONLY an environment and lighting reference. Preserve the pale warm beige limestone tabletop, matte warm ivory ceramic plate or shallow bowl, soft natural daylight from upper left, warm neutral colour grading, subtle shadows and natural editorial photographic texture. Completely replace the reference dish with the requested food. Camera: 45-degree overhead three-quarter angle, centered complete plate with clear breathing room, all food within the central square-safe area. Ordinary realistic cafe portion with natural handmade irregularities, detailed edible texture, no plastic shine, no excessive saturation. No hands, labels, text, logos, watermark, cutlery, tablecloth, scattered decorative ingredients or unrelated food. No separate side dishes unless explicitly requested. Subject: One large but realistic double beef cheeseburger in a broad sesame bun with two grilled beef patties, cheddar, lettuce, tomato, pickles and a little burger sauce. Two patties clearly visible, no exaggerated tower and no fries."
+      "size": 225554,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 is the EXISTING MENU ENVIRONMENT ONLY: preserve its warm pale-beige limestone tabletop, matte warm-ivory ceramic plate, natural window light from upper left, soft shadows and restrained warm-neutral grading. Reference image 2 is the OWNER'S BURGER SHAPE/ASSEMBLY REFERENCE: use the compact ordinary fast-food proportions and soft buns, ignore all interface icons, text, white/checkerboard background, screenshot borders and branding. Create a fresh believable food photograph of a practical everyday burger in that existing beige cafe environment. ONE burger only on ONE plate, no sides. Low three-quarter camera around 25 degrees above the table, visible filling, entire plate inside frame with generous margins, burger safely inside the central square for a phone crop. Burger is wider than tall, compact low layers resting on each other, no gaps, a soft lightly golden bun with fine bread pores, modest realistic patty thickness, tiny imperfections. Natural edible food, no hard cracked artisan roll, no glossy plastic brioche, no enormous gourmet meat patty, no tall display tower, no dripping cheese curtains or dripping sauce, no oversaturation or CGI appearance. No hands, cutlery, napkin, paper, wrappers, text, logos, watermark, extra props, fries, sauce cup or scattered garnish. Subject: A broad but realistically compact XL DOUBLE BEEF BURGER, clearly a larger version of the same simple family in owner reference 2. A slightly wider soft golden sesame bun, exactly TWO modest browned beef patties, two thin cheddar slices, a restrained layer of lettuce, one thin tomato slice, pickles and a little burger sauce. Make it larger by width and two thin meat layers, NOT by an exaggerated tall tower. Bun is about 12 cm wide, no middle bread layer, no third patty, no bacon, no skewers, no fries or extreme sauce.",
+      "servingReference": "Owner-selected compact burger examples and restaurant menu references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "4e5019f5-7442-48bd-a760-55f86f83e021",
@@ -2287,12 +2300,13 @@
       "category": "Фаст фуд",
       "description": "",
       "mediaId": "1cf06e8c-eaf6-5aca-ae94-a72008685f5d",
-      "path": "catalog-v1/remaining-fastfood-maxi-burger.webp",
-      "thumbPath": "catalog-v1/remaining-fastfood-maxi-burger-thumb.webp",
+      "path": "catalog-v1/remaining-fastfood-maxi-burger-serving-v2.webp",
+      "thumbPath": "catalog-v1/remaining-fastfood-maxi-burger-serving-v2-thumb.webp",
       "width": 1400,
       "height": 933,
-      "size": 237844,
-      "prompt": "Use case: photorealistic-natural. Asset type: high quality individual cafe menu photo, landscape 3:2. The supplied image is ONLY an environment and lighting reference. Preserve the pale warm beige limestone tabletop, matte warm ivory ceramic plate or shallow bowl, soft natural daylight from upper left, warm neutral colour grading, subtle shadows and natural editorial photographic texture. Completely replace the reference dish with the requested food. Camera: 45-degree overhead three-quarter angle, centered complete plate with clear breathing room, all food within the central square-safe area. Ordinary realistic cafe portion with natural handmade irregularities, detailed edible texture, no plastic shine, no excessive saturation. No hands, labels, text, logos, watermark, cutlery, tablecloth, scattered decorative ingredients or unrelated food. No separate side dishes unless explicitly requested. Subject: One generous single beef burger with a thick grilled beef patty, cheddar, lettuce, tomato and pickles in a golden sesame bun. Broad bun, ordinary restaurant portion and visible natural patty texture, no fries."
+      "size": 186698,
+      "prompt": "Use case: photorealistic-natural. Asset type: one individual Merenda cafe menu photograph, high resolution landscape 3:2. Reference image 1 is the EXISTING MENU ENVIRONMENT ONLY: preserve its warm pale-beige limestone tabletop, matte warm-ivory ceramic plate, natural window light from upper left, soft shadows and restrained warm-neutral grading. Reference image 2 is the OWNER'S BURGER SHAPE/ASSEMBLY REFERENCE: use the compact ordinary fast-food proportions and soft buns, ignore all interface icons, text, white/checkerboard background, screenshot borders and branding. Create a fresh believable food photograph of a practical everyday burger in that existing beige cafe environment. ONE burger only on ONE plate, no sides. Low three-quarter camera around 25 degrees above the table, visible filling, entire plate inside frame with generous margins, burger safely inside the central square for a phone crop. Burger is wider than tall, compact low layers resting on each other, no gaps, a soft lightly golden bun with fine bread pores, modest realistic patty thickness, tiny imperfections. Natural edible food, no hard cracked artisan roll, no glossy plastic brioche, no enormous gourmet meat patty, no tall display tower, no dripping cheese curtains or dripping sauce, no oversaturation or CGI appearance. No hands, cutlery, napkin, paper, wrappers, text, logos, watermark, extra props, fries, sauce cup or scattered garnish. Subject: A broad compact MAXI SINGLE BEEF BURGER in the same realistic fast-food series. Slightly wider soft golden sesame bun, ONE broad moderately thick grilled beef patty, one thin cheddar slice, a little green lettuce, one thin tomato slice, pickles and a small amount of burger sauce. Larger diameter than the simple hamburger, still a comfortable handheld sandwich with low layers. One patty only, no second meat layer, no giant dome bun, no exaggerated gourmet tower, no bacon, no fries or skewers.",
+      "servingReference": "Owner-selected compact burger examples and restaurant menu references, 2026-12-02; existing menu environment retained."
     },
     {
       "id": "4cdbe7f6-b654-4249-803c-a732edd5c658",
