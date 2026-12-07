@@ -32,7 +32,8 @@ export function Recommended({ section, anchorId }: { section: PageSection; ancho
         </Reveal>
       </Container>
       <div className="-mx-0">
-        <ul className="recommendation-strip flex snap-x snap-proximity touch-auto overscroll-x-contain gap-3 overflow-x-auto px-4 pb-3 scrollbar-none sm:px-6 lg:mx-auto lg:max-w-site lg:px-8 [scroll-padding-inline:1rem]">
+        {/* Unrevealed cards are shifted down; keep their overflow from capturing page scrolls. */}
+        <ul className="recommendation-strip flex snap-x snap-proximity touch-auto overscroll-x-contain gap-3 overflow-x-auto overflow-y-hidden px-4 pb-3 scrollbar-none sm:px-6 lg:mx-auto lg:max-w-site lg:px-8 [scroll-padding-inline:1rem]">
           {items.map((p, i) => {
             const menuId = menuIdByProduct.get(p.id) ?? '';
             const fallbackIcon = menus.find((m) => m.id === menuId)?.icon || 'utensils';
